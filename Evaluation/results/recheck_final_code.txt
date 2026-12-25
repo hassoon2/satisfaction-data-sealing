@@ -1,0 +1,50 @@
+SHA-256 of the code files used in this run:
+  a19f1bdc3805e35a55b04b8867fab0effd973b2d03b7ed1ca8fbbffb55723767 Sealing Tool/app.py
+  b014b9bee8704dac340023dd7b0c7f20a5902f2c92f637efe601facccee83f56 Sealing Tool/sealing/__init__.py
+  4af24de02a4b6d6212264ca60dc39d7c1b6896ac2429de978931c3907d24a955 Sealing Tool/sealing/acquire.py
+  56d4e60e691eee4cc668474afe595d901d3a91220c482acb13b1aaf3a1cef6db Sealing Tool/sealing/anchor.py
+  8056a080cba0dfac42bd9a1c349138bf69db318e589c18d58e0d7767e26a834d Sealing Tool/sealing/core.py
+  bfb0e39eed0759c4533d938d6ce67d64fba464be7c6b9e7b513a23764457e5c3 Sealing Tool/sealing/normalize.py
+  d8e803845a7b8d4001ae29397fb7766a4667f5a754566aa01d83725f562cf1cc Sealing Tool/sealing/store.py
+  ba20c8be6d81568573d53a8fd41df9b88029f6696412dad7e68d3b8c1b074350 Sealing Tool/sealing/verify.py
+  96894387942c0a3289dd055f54202da5d7d01edf5b0a8b0915a3317bc0d20408 Sealing Tool/templates/base.html
+  85da4ab30dabfb3ce8f67065b7fdb681d194a6791d1aada57a4abba94f2ba981 Sealing Tool/templates/commit.html
+  87da9e82e5c24f88b18d606891f303150782d8887d67986e22e4553f7c2732b4 Sealing Tool/templates/commit_done.html
+  2f49eb46805b05396e7c195e0a6523bd4b98508baa9a5f72a6c44075d2d345fa Sealing Tool/templates/download.html
+  79b26e93de99e5ccf9cf973eafdb575423bfbef89be3eda1f2cdd2d09937a49a Sealing Tool/templates/home.html
+  a86558ac5779e33207dd559d8f8329206b95883e2c9ea2f448cc888b3791826e Sealing Tool/templates/seal.html
+  6c8d3659c324225103f05474f31755f35fe60d430c96de7483ab921929de7812 Sealing Tool/templates/seal_columns.html
+  e9581272deb12142411f9266177f20edfc9ce0de2f34b8c854c10bade76e1869 Sealing Tool/templates/seal_done.html
+  62db56119d624f8ac9cbb09deafccc0044d3db01ae0c25f509bab64e8f935ad4 Sealing Tool/templates/verify.html
+  5f54d8f6aa4fb92d6f3227d1b8edb6ac59212d197b39e6de60afbc9bd33d3b6b Sealing Tool/templates/verify_result.html
+  7e5394fc742ea663eb438654070551f88159ab8fa804827514712346cb400ac4 Sealing Tool/static/style.css
+  eccdcb8acfe9cb7d420d5640cdae99a6553627edab9835da197c80c9064f1ba5 Evaluation/evaluation.py
+  439ee6bc98495ae39795bc45f90066467940b8b7bf2bcfeccad1f3c5c418fb55 Evaluation/excel_ops.ps1
+  7c791ee69110ee0a42df6b838522243210e5725ffdaae7025d1143fe1c274efb Evaluation/recheck_final_code.py
+
+datasets built again from their seeds: done
+excel: done
+attacks: done
+demonstration: done
+new checks: done
+partial and full verification: done
+naming stage 1 changed value: done
+naming stage 1 deleted row: done
+naming stage 1 inserted row: done
+naming stage 1 pair keeping the average: done
+naming stage 1 changed identifier: done
+naming stage 1 changed date: done
+naming stage 2 changed value: done
+naming stage 2 deleted row: done
+naming stage 2 inserted row: done
+naming stage 2 pair keeping the average: done
+naming stage 2 changed identifier: done
+naming stage 2 changed date: done
+naming stage 3 changed value: done
+naming stage 3 deleted row: done
+naming stage 3 inserted row: done
+naming stage 3 pair keeping the average: done
+naming stage 3 changed identifier: done
+naming stage 3 changed date: done
+
+MISMATCHES: 0

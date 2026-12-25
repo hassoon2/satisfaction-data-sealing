@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Download{% endblock %}
+{% block body %}
+<h1>4 Download</h1>
+{% if notice %}<div class="msg {{ 'bad' if problems else 'good' }}">{{ notice }}{% if problems %}<ul>{% for p in problems %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}</div>{% endif %}
+<h2>Sealed datasets</h2>
+{% if not datasets %}<p class="hint">Nothing sealed yet.</p>{% else %}
+<table>
+  <thead><tr><th>Dataset</th><th>Responses</th><th>Timestamp</th><th>Files</th></tr></thead>
+  <tbody>
+  {% for d in datasets %}{% set c = d.certificate %}
+  <tr>
+    <td>{{ c.dataset_name }}<br><span class="hash small">{{ c.dataset_hash[:24] }}…</span></td>
+    <td>{{ c.response_count }}</td>
+    <td>{% if c.anchored %}{{ c.timestamps[0].authority }}, {{ c.timestamps[0].time | replace('T', ' ') | replace('Z', ' UTC') }}{% else %}<span class="badtext">Not anchored</span>
+      <form method="post" action="{{ url_for('anchor_again', kind='dataset', key=d.key) }}"><button class="small-button">Timestamp now</button></form>{% endif %}</td>
+    <td class="links">
+      <a href="{{ url_for('dataset_file', key=d.key, name='certificate.json') }}">Certificate</a>
+      <a href="{{ url_for('dataset_file', key=d.key, name='stamp.txt') }}">Stamp</a>
+      <a href="{{ url_for('dataset_file', key=d.key, name='seal.json') }}">Seal file</a>
+      {% for f in d.files if f.startswith('data-with-ids') %}<a href="{{ url_for('dataset_file', key=d.key, name=f) }}">Data with identifiers</a>{% endfor %}
+    </td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+<p class="hint">The certificate and the stamp may be published, unless the survey is small and its answers are easy to guess. The seal file goes only with the data.</p>
+{% endif %}
+<h2>Commitments</h2>
+{% if not commitments %}<p class="hint">No commitment yet.</p>{% else %}
+<table>
+  <thead><tr><th>Survey</th><th>Period</th><th>Timestamp</th><th>File</th></tr></thead>
+  <tbody>
+  {% for c in commitments %}
+  <tr>
+    <td>{{ c.survey }}</td>
+    <td>{{ c.period.opens[:10] }} to {{ c.period.closes[:10] }}</td>
+    <td>{% if c.anchored %}{{ c.file.timestamps[0].authority }}, {{ c.file.timestamps[0].time | replace('T', ' ') | replace('Z', ' UTC') }}{% else %}<span class="badtext">Not anchored</span>
+      <form method="post" action="{{ url_for('anchor_again', kind='commitment', key=c.key) }}"><button class="small-button">Timestamp now</button></form>{% endif %}</td>
+    <td class="links"><a href="{{ url_for('commitment_file', key=c.key) }}">Commitment</a></td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endblock %}

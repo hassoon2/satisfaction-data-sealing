@@ -1,0 +1,8 @@
+VERIFICATION STAMP
+Dataset: Service Satisfaction (Test Form) - all responses
+Period: 2026-12-20 to 2026-12-20 (UTC+03:00)
+Responses: 15
+Indicator: Mean satisfaction = 3.73 (mean of the answers, columns: Are you satisfied with the service provided to you?)
+Indicator: Percentage satisfied (4 or 5) = 66.7% (percentage of answers at or above 4, columns: Are you satisfied with the service provided to you?)
+Dataset hash (SHA-256): 81087e17b43dd8e0f91cb7cb786e5623522ca4808057c8e6ee7cf690a2dcaada
+Timestamp: DigiCert, Inc., 2026-12-20 19:32:09 UTC

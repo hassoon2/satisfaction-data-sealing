@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Seal{% endblock %}
+{% block body %}
+<h1>2 Seal the exported file</h1>
+<p class="lead">Export the responses from the survey platform as .xlsx or CSV UTF-8, then choose the file here. The file stays on this computer.</p>
+{% if not commitments %}
+  <div class="msg bad">There is no commitment yet. <a href="{{ url_for('commit') }}">Make the commitment</a> first.</div>
+{% else %}
+<form method="post" enctype="multipart/form-data">
+  <label>Commitment this survey was made under
+    <select name="commitment">{% for c in commitments %}
+      <option value="{{ c.key }}" {% if form.commitment == c.key %}selected{% endif %}>{{ c.survey }} · {{ c.period.opens[:10] }} to {{ c.period.closes[:10] }}{% if not c.anchored %} · NOT ANCHORED{% endif %}</option>{% endfor %}
+    </select></label>
+  <label>Dataset name, as it will appear on the stamp
+    <input name="dataset_name" required value="{{ form.dataset_name }}"></label>
+  <label>Data file (.xlsx or .csv)
+    <input type="file" name="data" accept=".xlsx,.csv" required></label>
+  <label>Only if this data was cleaned from a dataset sealed earlier: the earlier certificate
+    <input type="file" name="parent" accept=".json"></label>
+  <button>Read the file</button>
+</form>
+{% endif %}
+{% endblock %}

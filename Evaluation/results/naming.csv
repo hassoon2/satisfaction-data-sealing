@@ -1,0 +1,1801 @@
+﻿stage,kind,trial,expected_changed,expected_deleted,expected_inserted,reported_changed,reported_deleted,reported_inserted,named_exactly,reported_as_changed,indicator_certificate,indicator_recalculated,baseline_reports_change,baseline_names_rows,note
+1,changed value,1,69,,,69,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 1
+1,changed value,2,93,,,93,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 4
+1,changed value,3,81,,,81,,,True,True,3.92,3.92,True,False,تعليق (اختياري): 'Too slow' -> 'شكراً\nالخدمة سريعة'
+1,changed value,4,53,,,53,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> '  الخدمة جيدة  '
+1,changed value,5,75,,,75,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 2
+1,changed value,6,80,,,80,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 2
+1,changed value,7,44,,,44,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 2 -> 4
+1,changed value,8,46,,,46,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 4
+1,changed value,9,69,,,69,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'شكراً\nالخدمة سريعة'
+1,changed value,10,62,,,62,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 5
+1,changed value,11,72,,,72,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 2
+1,changed value,12,75,,,75,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 5
+1,changed value,13,29,,,29,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 2
+1,changed value,14,51,,,51,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 1
+1,changed value,15,6,,,6,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 3
+1,changed value,16,6,,,6,,,True,True,3.92,3.92,True,False,تعليق (اختياري): 'Nice people\nThank you ' -> 'أتمنى سرعة الرد'
+1,changed value,17,51,,,51,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+1,changed value,18,34,,,34,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'شكراً لكم'
+1,changed value,19,39,,,39,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 2 -> 3
+1,changed value,20,74,,,74,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'الموظف متعاون'
+1,changed value,21,78,,,78,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 4
+1,changed value,22,15,,,15,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+1,changed value,23,81,,,81,,,True,True,3.92,3.92,True,False,تعليق (اختياري): 'Too slow' -> 'شكراً لكم'
+1,changed value,24,2,,,2,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 4
+1,changed value,25,62,,,62,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 1
+1,changed value,26,25,,,25,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 2 -> 3
+1,changed value,27,3,,,3,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 2 -> 4
+1,changed value,28,46,,,46,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 2
+1,changed value,29,55,,,55,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 3
+1,changed value,30,11,,,11,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+1,changed value,31,88,,,88,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 5
+1,changed value,32,96,,,96,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 3
+1,changed value,33,81,,,81,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 3
+1,changed value,34,45,,,45,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 2
+1,changed value,35,31,,,31,,,True,True,3.92,3.92,True,False,تعليق (اختياري): 'الموظف متعاون' -> 'Very helpful staff'
+1,changed value,36,16,,,16,,,True,True,3.92,3.92,True,False,تعليق (اختياري): 'Good  but  slow' -> 'Very helpful staff'
+1,changed value,37,52,,,52,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 2 -> 3
+1,changed value,38,66,,,66,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 5
+1,changed value,39,86,,,86,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 1
+1,changed value,40,33,,,33,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 3
+1,changed value,41,88,,,88,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 2
+1,changed value,42,63,,,63,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 2
+1,changed value,43,29,,,29,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 1
+1,changed value,44,13,,,13,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 4
+1,changed value,45,65,,,65,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'شكراً لكم'
+1,changed value,46,75,,,75,,,True,True,3.92,3.94,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 1 -> 5
+1,changed value,47,41,,,41,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 1
+1,changed value,48,79,,,79,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 1
+1,changed value,49,18,,,18,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 3
+1,changed value,50,2,,,2,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 4
+1,changed value,51,66,,,66,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 2
+1,changed value,52,28,,,28,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 2 -> 4
+1,changed value,53,96,,,96,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 1
+1,changed value,54,69,,,69,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 3
+1,changed value,55,17,,,17,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 3
+1,changed value,56,99,,,99,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'Good service'
+1,changed value,57,98,,,98,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'Good  but  slow'
+1,changed value,58,41,,,41,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 4
+1,changed value,59,30,,,30,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'شكراً\nالخدمة سريعة'
+1,changed value,60,8,,,8,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 5
+1,changed value,61,56,,,56,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 1
+1,changed value,62,14,,,14,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 1
+1,changed value,63,8,,,8,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'أتمنى سرعة الرد'
+1,changed value,64,58,,,58,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 1
+1,changed value,65,58,,,58,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 1
+1,changed value,66,2,,,2,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'الموظف متعاون'
+1,changed value,67,27,,,27,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+1,changed value,68,37,,,37,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'Good  but  slow'
+1,changed value,69,52,,,52,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 1
+1,changed value,70,93,,,93,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 2
+1,changed value,71,65,,,65,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 2
+1,changed value,72,33,,,33,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 4
+1,changed value,73,18,,,18,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'Nice people\nThank you '
+1,changed value,74,76,,,76,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'Good  but  slow'
+1,changed value,75,84,,,84,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'الموظف متعاون'
+1,changed value,76,37,,,37,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> '  الخدمة جيدة  '
+1,changed value,77,38,,,38,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 1
+1,changed value,78,49,,,49,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'Very helpful staff'
+1,changed value,79,33,,,33,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+1,changed value,80,76,,,76,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 1
+1,changed value,81,46,,,46,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'Nice people\nThank you '
+1,changed value,82,79,,,79,,,True,True,3.92,3.91,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 1
+1,changed value,83,69,,,69,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 5
+1,changed value,84,29,,,29,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 5
+1,changed value,85,92,,,92,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 2 -> 3
+1,changed value,86,87,,,87,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 4
+1,changed value,87,89,,,89,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'شكراً\nالخدمة سريعة'
+1,changed value,88,38,,,38,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+1,changed value,89,3,,,3,,,True,True,3.92,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 2 -> 3
+1,changed value,90,38,,,38,,,True,True,3.92,3.92,True,False,تعليق (اختياري): 'الانتظار طويل' -> 'الخدمة ممتازة'
+1,changed value,91,86,,,86,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 4
+1,changed value,92,11,,,11,,,True,True,3.92,3.92,True,False,تعليق (اختياري): 'Too slow' -> 'Good  but  slow'
+1,changed value,93,12,,,12,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+1,changed value,94,19,,,19,,,True,True,3.92,3.92,True,False,تعليق (اختياري): 'Too slow' -> 'Good  but  slow'
+1,changed value,95,43,,,43,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+1,changed value,96,39,,,39,,,True,True,3.92,3.92,True,False,تعليق (اختياري): 'Good  but  slow' -> 'Too slow'
+1,changed value,97,31,,,31,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 3
+1,changed value,98,43,,,43,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+1,changed value,99,51,,,51,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 3
+1,changed value,100,60,,,60,,,True,True,3.92,3.92,True,False,تعليق (اختياري): None -> 'الموظف متعاون'
+1,deleted row,1,,61,,,61,,True,True,3.92,3.93,True,False,
+1,deleted row,2,,8,,,8,,True,True,3.92,3.92,True,False,
+1,deleted row,3,,88,,,88,,True,True,3.92,3.92,True,False,
+1,deleted row,4,,59,,,59,,True,True,3.92,3.92,True,False,
+1,deleted row,5,,94,,,94,,True,True,3.92,3.93,True,False,
+1,deleted row,6,,68,,,68,,True,True,3.92,3.94,True,False,
+1,deleted row,7,,53,,,53,,True,True,3.92,3.92,True,False,
+1,deleted row,8,,86,,,86,,True,True,3.92,3.91,True,False,
+1,deleted row,9,,57,,,57,,True,True,3.92,3.93,True,False,
+1,deleted row,10,,51,,,51,,True,True,3.92,3.92,True,False,
+1,deleted row,11,,79,,,79,,True,True,3.92,3.92,True,False,
+1,deleted row,12,,31,,,31,,True,True,3.92,3.92,True,False,
+1,deleted row,13,,61,,,61,,True,True,3.92,3.93,True,False,
+1,deleted row,14,,46,,,46,,True,True,3.92,3.92,True,False,
+1,deleted row,15,,18,,,18,,True,True,3.92,3.92,True,False,
+1,deleted row,16,,49,,,49,,True,True,3.92,3.92,True,False,
+1,deleted row,17,,85,,,85,,True,True,3.92,3.92,True,False,
+1,deleted row,18,,41,,,41,,True,True,3.92,3.92,True,False,
+1,deleted row,19,,34,,,34,,True,True,3.92,3.94,True,False,
+1,deleted row,20,,37,,,37,,True,True,3.92,3.92,True,False,
+1,deleted row,21,,3,,,3,,True,True,3.92,3.94,True,False,
+1,deleted row,22,,4,,,4,,True,True,3.92,3.92,True,False,
+1,deleted row,23,,50,,,50,,True,True,3.92,3.93,True,False,
+1,deleted row,24,,71,,,71,,True,True,3.92,3.92,True,False,
+1,deleted row,25,,34,,,34,,True,True,3.92,3.94,True,False,
+1,deleted row,26,,17,,,17,,True,True,3.92,3.92,True,False,
+1,deleted row,27,,83,,,83,,True,True,3.92,3.92,True,False,
+1,deleted row,28,,85,,,85,,True,True,3.92,3.92,True,False,
+1,deleted row,29,,88,,,88,,True,True,3.92,3.92,True,False,
+1,deleted row,30,,92,,,92,,True,True,3.92,3.94,True,False,
+1,deleted row,31,,1,,,1,,True,True,3.92,3.93,True,False,
+1,deleted row,32,,31,,,31,,True,True,3.92,3.92,True,False,
+1,deleted row,33,,4,,,4,,True,True,3.92,3.92,True,False,
+1,deleted row,34,,5,,,5,,True,True,3.92,3.92,True,False,
+1,deleted row,35,,16,,,16,,True,True,3.92,3.93,True,False,
+1,deleted row,36,,57,,,57,,True,True,3.92,3.93,True,False,
+1,deleted row,37,,74,,,74,,True,True,3.92,3.91,True,False,
+1,deleted row,38,,31,,,31,,True,True,3.92,3.92,True,False,
+1,deleted row,39,,65,,,65,,True,True,3.92,3.92,True,False,
+1,deleted row,40,,89,,,89,,True,True,3.92,3.92,True,False,
+1,deleted row,41,,31,,,31,,True,True,3.92,3.92,True,False,
+1,deleted row,42,,4,,,4,,True,True,3.92,3.92,True,False,
+1,deleted row,43,,94,,,94,,True,True,3.92,3.93,True,False,
+1,deleted row,44,,41,,,41,,True,True,3.92,3.92,True,False,
+1,deleted row,45,,70,,,70,,True,True,3.92,3.92,True,False,
+1,deleted row,46,,77,,,77,,True,True,3.92,3.93,True,False,
+1,deleted row,47,,17,,,17,,True,True,3.92,3.92,True,False,
+1,deleted row,48,,67,,,67,,True,True,3.92,3.92,True,False,
+1,deleted row,49,,35,,,35,,True,True,3.92,3.93,True,False,
+1,deleted row,50,,57,,,57,,True,True,3.92,3.93,True,False,
+1,deleted row,51,,47,,,47,,True,True,3.92,3.93,True,False,
+1,deleted row,52,,6,,,6,,True,True,3.92,3.92,True,False,
+1,deleted row,53,,57,,,57,,True,True,3.92,3.93,True,False,
+1,deleted row,54,,95,,,95,,True,True,3.92,3.93,True,False,
+1,deleted row,55,,82,,,82,,True,True,3.92,3.92,True,False,
+1,deleted row,56,,87,,,87,,True,True,3.92,3.92,True,False,
+1,deleted row,57,,69,,,69,,True,True,3.92,3.92,True,False,
+1,deleted row,58,,11,,,11,,True,True,3.92,3.92,True,False,
+1,deleted row,59,,72,,,72,,True,True,3.92,3.93,True,False,
+1,deleted row,60,,85,,,85,,True,True,3.92,3.92,True,False,
+1,deleted row,61,,38,,,38,,True,True,3.92,3.92,True,False,
+1,deleted row,62,,27,,,27,,True,True,3.92,3.93,True,False,
+1,deleted row,63,,79,,,79,,True,True,3.92,3.92,True,False,
+1,deleted row,64,,52,,,52,,True,True,3.92,3.93,True,False,
+1,deleted row,65,,26,,,26,,True,True,3.92,3.93,True,False,
+1,deleted row,66,,53,,,53,,True,True,3.92,3.92,True,False,
+1,deleted row,67,,94,,,94,,True,True,3.92,3.93,True,False,
+1,deleted row,68,,49,,,49,,True,True,3.92,3.92,True,False,
+1,deleted row,69,,52,,,52,,True,True,3.92,3.93,True,False,
+1,deleted row,70,,54,,,54,,True,True,3.92,3.92,True,False,
+1,deleted row,71,,65,,,65,,True,True,3.92,3.92,True,False,
+1,deleted row,72,,5,,,5,,True,True,3.92,3.92,True,False,
+1,deleted row,73,,32,,,32,,True,True,3.92,3.92,True,False,
+1,deleted row,74,,5,,,5,,True,True,3.92,3.92,True,False,
+1,deleted row,75,,39,,,39,,True,True,3.92,3.93,True,False,
+1,deleted row,76,,30,,,30,,True,True,3.92,3.91,True,False,
+1,deleted row,77,,14,,,14,,True,True,3.92,3.92,True,False,
+1,deleted row,78,,53,,,53,,True,True,3.92,3.92,True,False,
+1,deleted row,79,,29,,,29,,True,True,3.92,3.93,True,False,
+1,deleted row,80,,99,,,99,,True,True,3.92,3.92,True,False,
+1,deleted row,81,,31,,,31,,True,True,3.92,3.92,True,False,
+1,deleted row,82,,98,,,98,,True,True,3.92,3.92,True,False,
+1,deleted row,83,,33,,,33,,True,True,3.92,3.92,True,False,
+1,deleted row,84,,53,,,53,,True,True,3.92,3.92,True,False,
+1,deleted row,85,,58,,,58,,True,True,3.92,3.92,True,False,
+1,deleted row,86,,72,,,72,,True,True,3.92,3.93,True,False,
+1,deleted row,87,,22,,,22,,True,True,3.92,3.92,True,False,
+1,deleted row,88,,91,,,91,,True,True,3.92,3.91,True,False,
+1,deleted row,89,,23,,,23,,True,True,3.92,3.92,True,False,
+1,deleted row,90,,77,,,77,,True,True,3.92,3.93,True,False,
+1,deleted row,91,,19,,,19,,True,True,3.92,3.92,True,False,
+1,deleted row,92,,89,,,89,,True,True,3.92,3.92,True,False,
+1,deleted row,93,,33,,,33,,True,True,3.92,3.92,True,False,
+1,deleted row,94,,90,,,90,,True,True,3.92,3.92,True,False,
+1,deleted row,95,,59,,,59,,True,True,3.92,3.92,True,False,
+1,deleted row,96,,71,,,71,,True,True,3.92,3.92,True,False,
+1,deleted row,97,,64,,,64,,True,True,3.92,3.93,True,False,
+1,deleted row,98,,7,,,7,,True,True,3.92,3.93,True,False,
+1,deleted row,99,,34,,,34,,True,True,3.92,3.94,True,False,
+1,deleted row,100,,63,,,63,,True,True,3.92,3.93,True,False,
+1,inserted row,1,,,900001,,,900001,True,True,3.92,3.93,True,False,at position 82
+1,inserted row,2,,,900002,,,900002,True,True,3.92,3.93,True,False,at position 97
+1,inserted row,3,,,900003,,,900003,True,True,3.92,3.91,True,False,at position 56
+1,inserted row,4,,,900004,,,900004,True,True,3.92,3.93,True,False,at position 16
+1,inserted row,5,,,900005,,,900005,True,True,3.92,3.93,True,False,at position 38
+1,inserted row,6,,,900006,,,900006,True,True,3.92,3.92,True,False,at position 29
+1,inserted row,7,,,900007,,,900007,True,True,3.92,3.93,True,False,at position 87
+1,inserted row,8,,,900008,,,900008,True,True,3.92,3.92,True,False,at position 95
+1,inserted row,9,,,900009,,,900009,True,True,3.92,3.92,True,False,at position 41
+1,inserted row,10,,,900010,,,900010,True,True,3.92,3.93,True,False,at position 93
+1,inserted row,11,,,900011,,,900011,True,True,3.92,3.93,True,False,at position 9
+1,inserted row,12,,,900012,,,900012,True,True,3.92,3.90,True,False,at position 51
+1,inserted row,13,,,900013,,,900013,True,True,3.92,3.91,True,False,at position 48
+1,inserted row,14,,,900014,,,900014,True,True,3.92,3.92,True,False,at position 6
+1,inserted row,15,,,900015,,,900015,True,True,3.92,3.91,True,False,at position 89
+1,inserted row,16,,,900016,,,900016,True,True,3.92,3.92,True,False,at position 54
+1,inserted row,17,,,900017,,,900017,True,True,3.92,3.92,True,False,at position 49
+1,inserted row,18,,,900018,,,900018,True,True,3.92,3.93,True,False,at position 82
+1,inserted row,19,,,900019,,,900019,True,True,3.92,3.93,True,False,at position 83
+1,inserted row,20,,,900020,,,900020,True,True,3.92,3.93,True,False,at position 36
+1,inserted row,21,,,900021,,,900021,True,True,3.92,3.92,True,False,at position 100
+1,inserted row,22,,,900022,,,900022,True,True,3.92,3.91,True,False,at position 65
+1,inserted row,23,,,900023,,,900023,True,True,3.92,3.93,True,False,at position 34
+1,inserted row,24,,,900024,,,900024,True,True,3.92,3.92,True,False,at position 4
+1,inserted row,25,,,900025,,,900025,True,True,3.92,3.92,True,False,at position 84
+1,inserted row,26,,,900026,,,900026,True,True,3.92,3.92,True,False,at position 40
+1,inserted row,27,,,900027,,,900027,True,True,3.92,3.92,True,False,at position 42
+1,inserted row,28,,,900028,,,900028,True,True,3.92,3.92,True,False,at position 95
+1,inserted row,29,,,900029,,,900029,True,True,3.92,3.93,True,False,at position 47
+1,inserted row,30,,,900030,,,900030,True,True,3.92,3.92,True,False,at position 40
+1,inserted row,31,,,900031,,,900031,True,True,3.92,3.91,True,False,at position 56
+1,inserted row,32,,,900032,,,900032,True,True,3.92,3.93,True,False,at position 65
+1,inserted row,33,,,900033,,,900033,True,True,3.92,3.91,True,False,at position 30
+1,inserted row,34,,,900034,,,900034,True,True,3.92,3.93,True,False,at position 3
+1,inserted row,35,,,900035,,,900035,True,True,3.92,3.93,True,False,at position 60
+1,inserted row,36,,,900036,,,900036,True,True,3.92,3.92,True,False,at position 69
+1,inserted row,37,,,900037,,,900037,True,True,3.92,3.92,True,False,at position 3
+1,inserted row,38,,,900038,,,900038,True,True,3.92,3.92,True,False,at position 38
+1,inserted row,39,,,900039,,,900039,True,True,3.92,3.92,True,False,at position 71
+1,inserted row,40,,,900040,,,900040,True,True,3.92,3.93,True,False,at position 95
+1,inserted row,41,,,900041,,,900041,True,True,3.92,3.92,True,False,at position 83
+1,inserted row,42,,,900042,,,900042,True,True,3.92,3.92,True,False,at position 35
+1,inserted row,43,,,900043,,,900043,True,True,3.92,3.92,True,False,at position 92
+1,inserted row,44,,,900044,,,900044,True,True,3.92,3.91,True,False,at position 12
+1,inserted row,45,,,900045,,,900045,True,True,3.92,3.93,True,False,at position 21
+1,inserted row,46,,,900046,,,900046,True,True,3.92,3.93,True,False,at position 71
+1,inserted row,47,,,900047,,,900047,True,True,3.92,3.91,True,False,at position 32
+1,inserted row,48,,,900048,,,900048,True,True,3.92,3.93,True,False,at position 90
+1,inserted row,49,,,900049,,,900049,True,True,3.92,3.93,True,False,at position 53
+1,inserted row,50,,,900050,,,900050,True,True,3.92,3.92,True,False,at position 60
+1,inserted row,51,,,900051,,,900051,True,True,3.92,3.93,True,False,at position 83
+1,inserted row,52,,,900052,,,900052,True,True,3.92,3.92,True,False,at position 7
+1,inserted row,53,,,900053,,,900053,True,True,3.92,3.93,True,False,at position 24
+1,inserted row,54,,,900054,,,900054,True,True,3.92,3.93,True,False,at position 23
+1,inserted row,55,,,900055,,,900055,True,True,3.92,3.91,True,False,at position 85
+1,inserted row,56,,,900056,,,900056,True,True,3.92,3.93,True,False,at position 60
+1,inserted row,57,,,900057,,,900057,True,True,3.92,3.91,True,False,at position 87
+1,inserted row,58,,,900058,,,900058,True,True,3.92,3.91,True,False,at position 34
+1,inserted row,59,,,900059,,,900059,True,True,3.92,3.92,True,False,at position 25
+1,inserted row,60,,,900060,,,900060,True,True,3.92,3.92,True,False,at position 67
+1,inserted row,61,,,900061,,,900061,True,True,3.92,3.93,True,False,at position 96
+1,inserted row,62,,,900062,,,900062,True,True,3.92,3.92,True,False,at position 8
+1,inserted row,63,,,900063,,,900063,True,True,3.92,3.92,True,False,at position 94
+1,inserted row,64,,,900064,,,900064,True,True,3.92,3.92,True,False,at position 94
+1,inserted row,65,,,900065,,,900065,True,True,3.92,3.92,True,False,at position 9
+1,inserted row,66,,,900066,,,900066,True,True,3.92,3.91,True,False,at position 101
+1,inserted row,67,,,900067,,,900067,True,True,3.92,3.92,True,False,at position 34
+1,inserted row,68,,,900068,,,900068,True,True,3.92,3.91,True,False,at position 79
+1,inserted row,69,,,900069,,,900069,True,True,3.92,3.92,True,False,at position 9
+1,inserted row,70,,,900070,,,900070,True,True,3.92,3.92,True,False,at position 30
+1,inserted row,71,,,900071,,,900071,True,True,3.92,3.91,True,False,at position 3
+1,inserted row,72,,,900072,,,900072,True,True,3.92,3.93,True,False,at position 16
+1,inserted row,73,,,900073,,,900073,True,True,3.92,3.92,True,False,at position 1
+1,inserted row,74,,,900074,,,900074,True,True,3.92,3.93,True,False,at position 74
+1,inserted row,75,,,900075,,,900075,True,True,3.92,3.93,True,False,at position 3
+1,inserted row,76,,,900076,,,900076,True,True,3.92,3.93,True,False,at position 68
+1,inserted row,77,,,900077,,,900077,True,True,3.92,3.93,True,False,at position 58
+1,inserted row,78,,,900078,,,900078,True,True,3.92,3.92,True,False,at position 12
+1,inserted row,79,,,900079,,,900079,True,True,3.92,3.93,True,False,at position 26
+1,inserted row,80,,,900080,,,900080,True,True,3.92,3.93,True,False,at position 26
+1,inserted row,81,,,900081,,,900081,True,True,3.92,3.93,True,False,at position 30
+1,inserted row,82,,,900082,,,900082,True,True,3.92,3.92,True,False,at position 67
+1,inserted row,83,,,900083,,,900083,True,True,3.92,3.93,True,False,at position 35
+1,inserted row,84,,,900084,,,900084,True,True,3.92,3.92,True,False,at position 85
+1,inserted row,85,,,900085,,,900085,True,True,3.92,3.92,True,False,at position 74
+1,inserted row,86,,,900086,,,900086,True,True,3.92,3.92,True,False,at position 62
+1,inserted row,87,,,900087,,,900087,True,True,3.92,3.92,True,False,at position 86
+1,inserted row,88,,,900088,,,900088,True,True,3.92,3.93,True,False,at position 100
+1,inserted row,89,,,900089,,,900089,True,True,3.92,3.93,True,False,at position 24
+1,inserted row,90,,,900090,,,900090,True,True,3.92,3.92,True,False,at position 65
+1,inserted row,91,,,900091,,,900091,True,True,3.92,3.92,True,False,at position 55
+1,inserted row,92,,,900092,,,900092,True,True,3.92,3.92,True,False,at position 19
+1,inserted row,93,,,900093,,,900093,True,True,3.92,3.92,True,False,at position 85
+1,inserted row,94,,,900094,,,900094,True,True,3.92,3.93,True,False,at position 13
+1,inserted row,95,,,900095,,,900095,True,True,3.92,3.92,True,False,at position 76
+1,inserted row,96,,,900096,,,900096,True,True,3.92,3.93,True,False,at position 76
+1,inserted row,97,,,900097,,,900097,True,True,3.92,3.92,True,False,at position 78
+1,inserted row,98,,,900098,,,900098,True,True,3.92,3.92,True,False,at position 44
+1,inserted row,99,,,900099,,,900099,True,True,3.92,3.93,True,False,at position 49
+1,inserted row,100,,,900100,,,900100,True,True,3.92,3.91,True,False,at position 65
+1,pair keeping the average,1,80 84,,,80 84,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,2,23 6,,,23 6,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,3,10 76,,,10 76,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,4,25 44,,,25 44,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,5,19 2,,,19 2,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,6,29 93,,,29 93,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,7,49 8,,,49 8,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,8,13 57,,,13 57,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,9,18 42,,,18 42,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,10,26 61,,,26 61,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,11,30 64,,,30 64,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,12,19 43,,,19 43,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,13,1 51,,,1 51,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,14,3 88,,,3 88,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,15,23 61,,,23 61,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,16,28 70,,,28 70,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,17,27 4,,,27 4,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,18,64 99,,,64 99,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,19,5 86,,,5 86,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,20,28 64,,,28 64,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,21,17 27,,,17 27,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,22,6 99,,,6 99,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,23,14 67,,,14 67,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,24,4 8,,,4 8,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,25,27 75,,,27 75,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,26,61 87,,,61 87,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,27,24 26,,,24 26,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,28,28 95,,,28 95,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,29,36 66,,,36 66,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,30,24 81,,,24 81,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,31,73 83,,,73 83,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,32,10 65,,,10 65,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,33,40 6,,,40 6,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,34,25 27,,,25 27,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,35,56 78,,,56 78,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,36,17 28,,,17 28,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,37,1 73,,,1 73,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,38,19 99,,,19 99,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,39,19 23,,,19 23,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,40,45 67,,,45 67,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,41,33 89,,,33 89,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,42,6 62,,,6 62,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,43,52 64,,,52 64,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,44,83 89,,,83 89,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,45,52 92,,,52 92,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,46,57 98,,,57 98,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,47,29 4,,,29 4,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,48,75 9,,,75 9,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,49,70 88,,,70 88,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,50,32 42,,,32 42,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,51,87 94,,,87 94,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,52,71 76,,,71 76,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,53,49 8,,,49 8,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,54,10 87,,,10 87,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,55,66 91,,,66 91,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,56,27 28,,,27 28,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,57,44 87,,,44 87,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,58,67 78,,,67 78,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,59,12 87,,,12 87,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,60,52 6,,,52 6,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,61,65 73,,,65 73,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,62,38 44,,,38 44,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,63,32 67,,,32 67,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,64,11 83,,,11 83,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,65,63 97,,,63 97,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,66,14 81,,,14 81,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,67,36 66,,,36 66,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,68,5 7,,,5 7,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,69,6 64,,,6 64,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,70,26 78,,,26 78,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,71,25 29,,,25 29,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,72,77 8,,,77 8,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,73,1 40,,,1 40,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,74,81 92,,,81 92,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,75,52 99,,,52 99,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,76,25 41,,,25 41,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,77,35 57,,,35 57,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,78,59 87,,,59 87,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,79,17 7,,,17 7,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,80,32 43,,,32 43,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,81,15 96,,,15 96,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,82,42 63,,,42 63,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,83,56 68,,,56 68,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,84,51 96,,,51 96,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,85,17 31,,,17 31,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,86,59 88,,,59 88,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,87,26 41,,,26 41,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,88,19 48,,,19 48,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,89,31 67,,,31 67,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,90,55 92,,,55 92,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,91,23 31,,,23 31,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,92,29 65,,,29 65,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,93,16 45,,,16 45,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,94,34 95,,,34 95,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,95,17 70,,,17 70,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+1,pair keeping the average,96,39 40,,,39 40,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,97,19 65,,,19 65,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,98,44 83,,,44 83,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,pair keeping the average,99,5 78,,,5 78,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+1,pair keeping the average,100,61 81,,,61 81,,,True,True,3.92,3.92,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+1,changed identifier,1,,39,900001,,39,900001,True,True,3.92,3.92,True,False,39 -> 900001
+1,changed identifier,2,,14,900002,,14,900002,True,True,3.92,3.92,True,False,14 -> 900002
+1,changed identifier,3,,92,900003,,92,900003,True,True,3.92,3.92,True,False,92 -> 900003
+1,changed identifier,4,,74,900004,,74,900004,True,True,3.92,3.92,True,False,74 -> 900004
+1,changed identifier,5,,52,900005,,52,900005,True,True,3.92,3.92,True,False,52 -> 900005
+1,changed identifier,6,,99,900006,,99,900006,True,True,3.92,3.92,True,False,99 -> 900006
+1,changed identifier,7,,21,900007,,21,900007,True,True,3.92,3.92,True,False,21 -> 900007
+1,changed identifier,8,,53,900008,,53,900008,True,True,3.92,3.92,True,False,53 -> 900008
+1,changed identifier,9,,35,900009,,35,900009,True,True,3.92,3.92,True,False,35 -> 900009
+1,changed identifier,10,,17,900010,,17,900010,True,True,3.92,3.92,True,False,17 -> 900010
+1,changed identifier,11,,80,900011,,80,900011,True,True,3.92,3.92,True,False,80 -> 900011
+1,changed identifier,12,,81,900012,,81,900012,True,True,3.92,3.92,True,False,81 -> 900012
+1,changed identifier,13,,50,900013,,50,900013,True,True,3.92,3.92,True,False,50 -> 900013
+1,changed identifier,14,,90,900014,,90,900014,True,True,3.92,3.92,True,False,90 -> 900014
+1,changed identifier,15,,96,900015,,96,900015,True,True,3.92,3.92,True,False,96 -> 900015
+1,changed identifier,16,,26,900016,,26,900016,True,True,3.92,3.92,True,False,26 -> 900016
+1,changed identifier,17,,76,900017,,76,900017,True,True,3.92,3.92,True,False,76 -> 900017
+1,changed identifier,18,,51,900018,,51,900018,True,True,3.92,3.92,True,False,51 -> 900018
+1,changed identifier,19,,47,900019,,47,900019,True,True,3.92,3.92,True,False,47 -> 900019
+1,changed identifier,20,,59,900020,,59,900020,True,True,3.92,3.92,True,False,59 -> 900020
+1,changed identifier,21,,3,900021,,3,900021,True,True,3.92,3.92,True,False,3 -> 900021
+1,changed identifier,22,,67,900022,,67,900022,True,True,3.92,3.92,True,False,67 -> 900022
+1,changed identifier,23,,4,900023,,4,900023,True,True,3.92,3.92,True,False,4 -> 900023
+1,changed identifier,24,,65,900024,,65,900024,True,True,3.92,3.92,True,False,65 -> 900024
+1,changed identifier,25,,19,900025,,19,900025,True,True,3.92,3.92,True,False,19 -> 900025
+1,changed identifier,26,,68,900026,,68,900026,True,True,3.92,3.92,True,False,68 -> 900026
+1,changed identifier,27,,75,900027,,75,900027,True,True,3.92,3.92,True,False,75 -> 900027
+1,changed identifier,28,,88,900028,,88,900028,True,True,3.92,3.92,True,False,88 -> 900028
+1,changed identifier,29,,26,900029,,26,900029,True,True,3.92,3.92,True,False,26 -> 900029
+1,changed identifier,30,,38,900030,,38,900030,True,True,3.92,3.92,True,False,38 -> 900030
+1,changed identifier,31,,59,900031,,59,900031,True,True,3.92,3.92,True,False,59 -> 900031
+1,changed identifier,32,,89,900032,,89,900032,True,True,3.92,3.92,True,False,89 -> 900032
+1,changed identifier,33,,14,900033,,14,900033,True,True,3.92,3.92,True,False,14 -> 900033
+1,changed identifier,34,,4,900034,,4,900034,True,True,3.92,3.92,True,False,4 -> 900034
+1,changed identifier,35,,28,900035,,28,900035,True,True,3.92,3.92,True,False,28 -> 900035
+1,changed identifier,36,,97,900036,,97,900036,True,True,3.92,3.92,True,False,97 -> 900036
+1,changed identifier,37,,73,900037,,73,900037,True,True,3.92,3.92,True,False,73 -> 900037
+1,changed identifier,38,,37,900038,,37,900038,True,True,3.92,3.92,True,False,37 -> 900038
+1,changed identifier,39,,59,900039,,59,900039,True,True,3.92,3.92,True,False,59 -> 900039
+1,changed identifier,40,,37,900040,,37,900040,True,True,3.92,3.92,True,False,37 -> 900040
+1,changed identifier,41,,43,900041,,43,900041,True,True,3.92,3.92,True,False,43 -> 900041
+1,changed identifier,42,,95,900042,,95,900042,True,True,3.92,3.92,True,False,95 -> 900042
+1,changed identifier,43,,57,900043,,57,900043,True,True,3.92,3.92,True,False,57 -> 900043
+1,changed identifier,44,,71,900044,,71,900044,True,True,3.92,3.92,True,False,71 -> 900044
+1,changed identifier,45,,9,900045,,9,900045,True,True,3.92,3.92,True,False,9 -> 900045
+1,changed identifier,46,,99,900046,,99,900046,True,True,3.92,3.92,True,False,99 -> 900046
+1,changed identifier,47,,59,900047,,59,900047,True,True,3.92,3.92,True,False,59 -> 900047
+1,changed identifier,48,,24,900048,,24,900048,True,True,3.92,3.92,True,False,24 -> 900048
+1,changed identifier,49,,27,900049,,27,900049,True,True,3.92,3.92,True,False,27 -> 900049
+1,changed identifier,50,,17,900050,,17,900050,True,True,3.92,3.92,True,False,17 -> 900050
+1,changed identifier,51,,77,900051,,77,900051,True,True,3.92,3.92,True,False,77 -> 900051
+1,changed identifier,52,,17,900052,,17,900052,True,True,3.92,3.92,True,False,17 -> 900052
+1,changed identifier,53,,66,900053,,66,900053,True,True,3.92,3.92,True,False,66 -> 900053
+1,changed identifier,54,,28,900054,,28,900054,True,True,3.92,3.92,True,False,28 -> 900054
+1,changed identifier,55,,34,900055,,34,900055,True,True,3.92,3.92,True,False,34 -> 900055
+1,changed identifier,56,,94,900056,,94,900056,True,True,3.92,3.92,True,False,94 -> 900056
+1,changed identifier,57,,50,900057,,50,900057,True,True,3.92,3.92,True,False,50 -> 900057
+1,changed identifier,58,,78,900058,,78,900058,True,True,3.92,3.92,True,False,78 -> 900058
+1,changed identifier,59,,14,900059,,14,900059,True,True,3.92,3.92,True,False,14 -> 900059
+1,changed identifier,60,,83,900060,,83,900060,True,True,3.92,3.92,True,False,83 -> 900060
+1,changed identifier,61,,22,900061,,22,900061,True,True,3.92,3.92,True,False,22 -> 900061
+1,changed identifier,62,,48,900062,,48,900062,True,True,3.92,3.92,True,False,48 -> 900062
+1,changed identifier,63,,91,900063,,91,900063,True,True,3.92,3.92,True,False,91 -> 900063
+1,changed identifier,64,,63,900064,,63,900064,True,True,3.92,3.92,True,False,63 -> 900064
+1,changed identifier,65,,61,900065,,61,900065,True,True,3.92,3.92,True,False,61 -> 900065
+1,changed identifier,66,,38,900066,,38,900066,True,True,3.92,3.92,True,False,38 -> 900066
+1,changed identifier,67,,99,900067,,99,900067,True,True,3.92,3.92,True,False,99 -> 900067
+1,changed identifier,68,,98,900068,,98,900068,True,True,3.92,3.92,True,False,98 -> 900068
+1,changed identifier,69,,81,900069,,81,900069,True,True,3.92,3.92,True,False,81 -> 900069
+1,changed identifier,70,,77,900070,,77,900070,True,True,3.92,3.92,True,False,77 -> 900070
+1,changed identifier,71,,68,900071,,68,900071,True,True,3.92,3.92,True,False,68 -> 900071
+1,changed identifier,72,,46,900072,,46,900072,True,True,3.92,3.92,True,False,46 -> 900072
+1,changed identifier,73,,30,900073,,30,900073,True,True,3.92,3.92,True,False,30 -> 900073
+1,changed identifier,74,,19,900074,,19,900074,True,True,3.92,3.92,True,False,19 -> 900074
+1,changed identifier,75,,17,900075,,17,900075,True,True,3.92,3.92,True,False,17 -> 900075
+1,changed identifier,76,,1,900076,,1,900076,True,True,3.92,3.92,True,False,1 -> 900076
+1,changed identifier,77,,40,900077,,40,900077,True,True,3.92,3.92,True,False,40 -> 900077
+1,changed identifier,78,,43,900078,,43,900078,True,True,3.92,3.92,True,False,43 -> 900078
+1,changed identifier,79,,60,900079,,60,900079,True,True,3.92,3.92,True,False,60 -> 900079
+1,changed identifier,80,,21,900080,,21,900080,True,True,3.92,3.92,True,False,21 -> 900080
+1,changed identifier,81,,28,900081,,28,900081,True,True,3.92,3.92,True,False,28 -> 900081
+1,changed identifier,82,,83,900082,,83,900082,True,True,3.92,3.92,True,False,83 -> 900082
+1,changed identifier,83,,25,900083,,25,900083,True,True,3.92,3.92,True,False,25 -> 900083
+1,changed identifier,84,,71,900084,,71,900084,True,True,3.92,3.92,True,False,71 -> 900084
+1,changed identifier,85,,34,900085,,34,900085,True,True,3.92,3.92,True,False,34 -> 900085
+1,changed identifier,86,,30,900086,,30,900086,True,True,3.92,3.92,True,False,30 -> 900086
+1,changed identifier,87,,28,900087,,28,900087,True,True,3.92,3.92,True,False,28 -> 900087
+1,changed identifier,88,,63,900088,,63,900088,True,True,3.92,3.92,True,False,63 -> 900088
+1,changed identifier,89,,12,900089,,12,900089,True,True,3.92,3.92,True,False,12 -> 900089
+1,changed identifier,90,,66,900090,,66,900090,True,True,3.92,3.92,True,False,66 -> 900090
+1,changed identifier,91,,79,900091,,79,900091,True,True,3.92,3.92,True,False,79 -> 900091
+1,changed identifier,92,,2,900092,,2,900092,True,True,3.92,3.92,True,False,2 -> 900092
+1,changed identifier,93,,27,900093,,27,900093,True,True,3.92,3.92,True,False,27 -> 900093
+1,changed identifier,94,,79,900094,,79,900094,True,True,3.92,3.92,True,False,79 -> 900094
+1,changed identifier,95,,18,900095,,18,900095,True,True,3.92,3.92,True,False,18 -> 900095
+1,changed identifier,96,,75,900096,,75,900096,True,True,3.92,3.92,True,False,75 -> 900096
+1,changed identifier,97,,35,900097,,35,900097,True,True,3.92,3.92,True,False,35 -> 900097
+1,changed identifier,98,,28,900098,,28,900098,True,True,3.92,3.92,True,False,28 -> 900098
+1,changed identifier,99,,85,900099,,85,900099,True,True,3.92,3.92,True,False,85 -> 900099
+1,changed identifier,100,,89,900100,,89,900100,True,True,3.92,3.92,True,False,89 -> 900100
+1,changed date,1,1,,,1,,,True,True,3.92,3.92,True,False,"shifted 2 days, 21:04:00"
+1,changed date,2,77,,,77,,,True,True,3.92,3.92,True,False,"shifted 2 days, 15:22:00"
+1,changed date,3,57,,,57,,,True,True,3.92,3.92,True,False,"shifted -3 days, 22:36:00"
+1,changed date,4,70,,,70,,,True,True,3.92,3.92,True,False,"shifted 2 days, 21:17:00"
+1,changed date,5,78,,,78,,,True,True,3.92,3.92,True,False,shifted 3:13:00
+1,changed date,6,60,,,60,,,True,True,3.92,3.92,True,False,"shifted -3 days, 8:21:00"
+1,changed date,7,24,,,24,,,True,True,3.92,3.92,True,False,"shifted -3 days, 23:17:00"
+1,changed date,8,51,,,51,,,True,True,3.92,3.92,True,False,shifted 16:59:00
+1,changed date,9,39,,,39,,,True,True,3.92,3.92,True,False,"shifted -3 days, 7:00:00"
+1,changed date,10,7,,,7,,,True,True,3.92,3.92,True,False,"shifted -3 days, 19:30:00"
+1,changed date,11,57,,,57,,,True,True,3.92,3.92,True,False,"shifted -3 days, 23:55:00"
+1,changed date,12,67,,,67,,,True,True,3.92,3.92,True,False,"shifted 2 days, 15:39:00"
+1,changed date,13,100,,,100,,,True,True,3.92,3.92,True,False,"shifted -2 days, 19:27:00"
+1,changed date,14,29,,,29,,,True,True,3.92,3.92,True,False,"shifted -1 day, 1:13:00"
+1,changed date,15,6,,,6,,,True,True,3.92,3.92,True,False,"shifted -1 day, 21:31:00"
+1,changed date,16,11,,,11,,,True,True,3.92,3.92,True,False,"shifted 2 days, 5:34:00"
+1,changed date,17,34,,,34,,,True,True,3.92,3.92,True,False,"shifted 2 days, 13:49:00"
+1,changed date,18,7,,,7,,,True,True,3.92,3.92,True,False,shifted 22:12:00
+1,changed date,19,22,,,22,,,True,True,3.92,3.92,True,False,shifted 0:52:00
+1,changed date,20,73,,,73,,,True,True,3.92,3.92,True,False,"shifted 1 day, 18:03:00"
+1,changed date,21,22,,,22,,,True,True,3.92,3.92,True,False,"shifted -2 days, 12:30:00"
+1,changed date,22,61,,,61,,,True,True,3.92,3.92,True,False,shifted 12:23:00
+1,changed date,23,10,,,10,,,True,True,3.92,3.92,True,False,shifted 14:26:00
+1,changed date,24,4,,,4,,,True,True,3.92,3.92,True,False,"shifted -2 days, 12:43:00"
+1,changed date,25,8,,,8,,,True,True,3.92,3.92,True,False,shifted 13:13:00
+1,changed date,26,42,,,42,,,True,True,3.92,3.92,True,False,"shifted -1 day, 14:12:00"
+1,changed date,27,10,,,10,,,True,True,3.92,3.92,True,False,"shifted 2 days, 6:28:00"
+1,changed date,28,67,,,67,,,True,True,3.92,3.92,True,False,"shifted 1 day, 9:27:00"
+1,changed date,29,59,,,59,,,True,True,3.92,3.92,True,False,"shifted -3 days, 15:30:00"
+1,changed date,30,4,,,4,,,True,True,3.92,3.92,True,False,"shifted -1 day, 12:32:00"
+1,changed date,31,87,,,87,,,True,True,3.92,3.92,True,False,shifted 13:55:00
+1,changed date,32,18,,,18,,,True,True,3.92,3.92,True,False,"shifted 1 day, 19:16:00"
+1,changed date,33,100,,,100,,,True,True,3.92,3.92,True,False,"shifted -3 days, 2:26:00"
+1,changed date,34,17,,,17,,,True,True,3.92,3.92,True,False,"shifted 1 day, 17:42:00"
+1,changed date,35,11,,,11,,,True,True,3.92,3.92,True,False,"shifted -1 day, 23:45:00"
+1,changed date,36,66,,,66,,,True,True,3.92,3.92,True,False,"shifted -1 day, 10:31:00"
+1,changed date,37,79,,,79,,,True,True,3.92,3.92,True,False,"shifted 1 day, 0:31:00"
+1,changed date,38,67,,,67,,,True,True,3.92,3.92,True,False,"shifted 1 day, 23:44:00"
+1,changed date,39,4,,,4,,,True,True,3.92,3.92,True,False,shifted 12:03:00
+1,changed date,40,87,,,87,,,True,True,3.92,3.92,True,False,"shifted 1 day, 13:47:00"
+1,changed date,41,27,,,27,,,True,True,3.92,3.92,True,False,"shifted -3 days, 13:02:00"
+1,changed date,42,62,,,62,,,True,True,3.92,3.92,True,False,"shifted 1 day, 23:41:00"
+1,changed date,43,43,,,43,,,True,True,3.92,3.92,True,False,"shifted -2 days, 2:40:00"
+1,changed date,44,16,,,16,,,True,True,3.92,3.92,True,False,"shifted -3 days, 13:20:00"
+1,changed date,45,89,,,89,,,True,True,3.92,3.92,True,False,"shifted 1 day, 21:08:00"
+1,changed date,46,32,,,32,,,True,True,3.92,3.92,True,False,"shifted 2 days, 5:36:00"
+1,changed date,47,7,,,7,,,True,True,3.92,3.92,True,False,shifted 3:40:00
+1,changed date,48,46,,,46,,,True,True,3.92,3.92,True,False,"shifted -2 days, 18:03:00"
+1,changed date,49,100,,,100,,,True,True,3.92,3.92,True,False,"shifted -2 days, 15:55:00"
+1,changed date,50,3,,,3,,,True,True,3.92,3.92,True,False,shifted 23:57:00
+1,changed date,51,47,,,47,,,True,True,3.92,3.92,True,False,"shifted -2 days, 20:27:00"
+1,changed date,52,95,,,95,,,True,True,3.92,3.92,True,False,shifted 8:08:00
+1,changed date,53,66,,,66,,,True,True,3.92,3.92,True,False,"shifted -3 days, 17:53:00"
+1,changed date,54,57,,,57,,,True,True,3.92,3.92,True,False,"shifted -1 day, 12:26:00"
+1,changed date,55,49,,,49,,,True,True,3.92,3.92,True,False,"shifted 2 days, 9:15:00"
+1,changed date,56,29,,,29,,,True,True,3.92,3.92,True,False,shifted 6:19:00
+1,changed date,57,78,,,78,,,True,True,3.92,3.92,True,False,"shifted -3 days, 9:09:00"
+1,changed date,58,25,,,25,,,True,True,3.92,3.92,True,False,"shifted 2 days, 0:30:00"
+1,changed date,59,79,,,79,,,True,True,3.92,3.92,True,False,"shifted -1 day, 15:32:00"
+1,changed date,60,14,,,14,,,True,True,3.92,3.92,True,False,"shifted 1 day, 5:36:00"
+1,changed date,61,19,,,19,,,True,True,3.92,3.92,True,False,"shifted -1 day, 16:59:00"
+1,changed date,62,15,,,15,,,True,True,3.92,3.92,True,False,shifted 23:11:00
+1,changed date,63,19,,,19,,,True,True,3.92,3.92,True,False,shifted 14:51:00
+1,changed date,64,5,,,5,,,True,True,3.92,3.92,True,False,"shifted 2 days, 15:06:00"
+1,changed date,65,12,,,12,,,True,True,3.92,3.92,True,False,"shifted -2 days, 20:43:00"
+1,changed date,66,33,,,33,,,True,True,3.92,3.92,True,False,shifted 18:00:00
+1,changed date,67,25,,,25,,,True,True,3.92,3.92,True,False,"shifted -2 days, 10:58:00"
+1,changed date,68,67,,,67,,,True,True,3.92,3.92,True,False,"shifted -2 days, 0:44:00"
+1,changed date,69,54,,,54,,,True,True,3.92,3.92,True,False,"shifted -1 day, 4:33:00"
+1,changed date,70,21,,,21,,,True,True,3.92,3.92,True,False,"shifted -2 days, 21:24:00"
+1,changed date,71,2,,,2,,,True,True,3.92,3.92,True,False,"shifted 1 day, 14:02:00"
+1,changed date,72,41,,,41,,,True,True,3.92,3.92,True,False,"shifted 1 day, 9:57:00"
+1,changed date,73,82,,,82,,,True,True,3.92,3.92,True,False,shifted 13:50:00
+1,changed date,74,94,,,94,,,True,True,3.92,3.92,True,False,shifted 17:21:00
+1,changed date,75,83,,,83,,,True,True,3.92,3.92,True,False,shifted 18:32:00
+1,changed date,76,17,,,17,,,True,True,3.92,3.92,True,False,"shifted -2 days, 21:00:00"
+1,changed date,77,18,,,18,,,True,True,3.92,3.92,True,False,"shifted 1 day, 6:25:00"
+1,changed date,78,29,,,29,,,True,True,3.92,3.92,True,False,"shifted -3 days, 20:01:00"
+1,changed date,79,45,,,45,,,True,True,3.92,3.92,True,False,"shifted -1 day, 11:41:00"
+1,changed date,80,57,,,57,,,True,True,3.92,3.92,True,False,shifted 6:32:00
+1,changed date,81,69,,,69,,,True,True,3.92,3.92,True,False,shifted 17:39:00
+1,changed date,82,91,,,91,,,True,True,3.92,3.92,True,False,"shifted -1 day, 2:27:00"
+1,changed date,83,29,,,29,,,True,True,3.92,3.92,True,False,"shifted -2 days, 17:33:00"
+1,changed date,84,24,,,24,,,True,True,3.92,3.92,True,False,shifted 6:03:00
+1,changed date,85,70,,,70,,,True,True,3.92,3.92,True,False,"shifted -3 days, 18:13:00"
+1,changed date,86,72,,,72,,,True,True,3.92,3.92,True,False,shifted 16:35:00
+1,changed date,87,9,,,9,,,True,True,3.92,3.92,True,False,shifted 7:18:00
+1,changed date,88,27,,,27,,,True,True,3.92,3.92,True,False,"shifted 2 days, 8:21:00"
+1,changed date,89,91,,,91,,,True,True,3.92,3.92,True,False,"shifted 1 day, 9:15:00"
+1,changed date,90,45,,,45,,,True,True,3.92,3.92,True,False,shifted 1:29:00
+1,changed date,91,57,,,57,,,True,True,3.92,3.92,True,False,"shifted -3 days, 4:08:00"
+1,changed date,92,19,,,19,,,True,True,3.92,3.92,True,False,"shifted 2 days, 10:22:00"
+1,changed date,93,56,,,56,,,True,True,3.92,3.92,True,False,"shifted -1 day, 0:08:00"
+1,changed date,94,41,,,41,,,True,True,3.92,3.92,True,False,"shifted 1 day, 1:50:00"
+1,changed date,95,5,,,5,,,True,True,3.92,3.92,True,False,"shifted 1 day, 15:34:00"
+1,changed date,96,57,,,57,,,True,True,3.92,3.92,True,False,shifted 6:32:00
+1,changed date,97,71,,,71,,,True,True,3.92,3.92,True,False,"shifted 1 day, 8:49:00"
+1,changed date,98,40,,,40,,,True,True,3.92,3.92,True,False,"shifted -1 day, 22:09:00"
+1,changed date,99,35,,,35,,,True,True,3.92,3.92,True,False,"shifted 2 days, 13:21:00"
+1,changed date,100,6,,,6,,,True,True,3.92,3.92,True,False,shifted 13:02:00
+2,changed value,1,691,,,691,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 1
+2,changed value,2,569,,,569,,,True,True,3.95,3.95,True,False,تعليق (اختياري): 'الخدمة ممتازة' -> 'Thank you'
+2,changed value,3,113,,,113,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 3
+2,changed value,4,770,,,770,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'الانتظار طويل'
+2,changed value,5,769,,,769,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+2,changed value,6,25,,,25,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 3
+2,changed value,7,70,,,70,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'Good service'
+2,changed value,8,666,,,666,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 3
+2,changed value,9,769,,,769,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'شكراً\nالخدمة سريعة'
+2,changed value,10,393,,,393,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 1
+2,changed value,11,615,,,615,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 2
+2,changed value,12,604,,,604,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 5
+2,changed value,13,432,,,432,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 5
+2,changed value,14,782,,,782,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 5
+2,changed value,15,99,,,99,,,True,True,3.95,3.95,True,False,تعليق (اختياري): 'Thank you' -> 'شكراً\nالخدمة سريعة'
+2,changed value,16,536,,,536,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 1 -> 3
+2,changed value,17,226,,,226,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 3
+2,changed value,18,548,,,548,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 1
+2,changed value,19,564,,,564,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 5
+2,changed value,20,234,,,234,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'الموظف متعاون'
+2,changed value,21,865,,,865,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 1
+2,changed value,22,895,,,895,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'Good  but  slow'
+2,changed value,23,933,,,933,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 3
+2,changed value,24,576,,,576,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 3
+2,changed value,25,236,,,236,,,True,True,3.95,3.95,True,False,تعليق (اختياري): '  الخدمة جيدة  ' -> 'Good  but  slow'
+2,changed value,26,72,,,72,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 5
+2,changed value,27,462,,,462,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 1
+2,changed value,28,743,,,743,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 4
+2,changed value,29,452,,,452,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'Good  but  slow'
+2,changed value,30,802,,,802,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 3
+2,changed value,31,773,,,773,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 2
+2,changed value,32,11,,,11,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 1
+2,changed value,33,349,,,349,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 3
+2,changed value,34,444,,,444,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 1
+2,changed value,35,169,,,169,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'الانتظار طويل'
+2,changed value,36,64,,,64,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 4
+2,changed value,37,589,,,589,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 1 -> 4
+2,changed value,38,738,,,738,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 2 -> 1
+2,changed value,39,238,,,238,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 4
+2,changed value,40,96,,,96,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 1
+2,changed value,41,326,,,326,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 2
+2,changed value,42,47,,,47,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 4
+2,changed value,43,451,,,451,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 3
+2,changed value,44,925,,,925,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+2,changed value,45,689,,,689,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+2,changed value,46,600,,,600,,,True,True,3.95,3.95,True,False,تعليق (اختياري): 'Thank you' -> 'Good  but  slow'
+2,changed value,47,579,,,579,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+2,changed value,48,108,,,108,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'Thank you'
+2,changed value,49,287,,,287,,,True,True,3.95,3.95,True,False,تعليق (اختياري): 'شكراً\nالخدمة سريعة' -> 'الخدمة ممتازة'
+2,changed value,50,305,,,305,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 1
+2,changed value,51,693,,,693,,,True,True,3.95,3.95,True,False,تعليق (اختياري): 'الخدمة ممتازة' -> 'Nice people\nThank you '
+2,changed value,52,987,,,987,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'الانتظار طويل'
+2,changed value,53,551,,,551,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 1
+2,changed value,54,713,,,713,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 4
+2,changed value,55,662,,,662,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+2,changed value,56,889,,,889,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 2
+2,changed value,57,287,,,287,,,True,True,3.95,3.95,True,False,تعليق (اختياري): 'شكراً\nالخدمة سريعة' -> 'الانتظار طويل'
+2,changed value,58,53,,,53,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 3
+2,changed value,59,818,,,818,,,True,True,3.95,3.95,True,False,تعليق (اختياري): 'الخدمة ممتازة' -> 'Thank you'
+2,changed value,60,158,,,158,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 1
+2,changed value,61,229,,,229,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 3
+2,changed value,62,660,,,660,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'شكراً لكم'
+2,changed value,63,361,,,361,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 1
+2,changed value,64,602,,,602,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'Good  but  slow'
+2,changed value,65,571,,,571,,,True,True,3.95,3.95,True,False,تعليق (اختياري): 'شكراً\nالخدمة سريعة' -> 'Too slow'
+2,changed value,66,686,,,686,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 5
+2,changed value,67,78,,,78,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 4
+2,changed value,68,220,,,220,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 4
+2,changed value,69,925,,,925,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 3
+2,changed value,70,602,,,602,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 1 -> 4
+2,changed value,71,969,,,969,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'Thank you'
+2,changed value,72,292,,,292,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 2 -> 1
+2,changed value,73,520,,,520,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 1
+2,changed value,74,354,,,354,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+2,changed value,75,221,,,221,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 3
+2,changed value,76,934,,,934,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 1
+2,changed value,77,523,,,523,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 1
+2,changed value,78,109,,,109,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 1
+2,changed value,79,768,,,768,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 3
+2,changed value,80,588,,,588,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 1
+2,changed value,81,149,,,149,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 2 -> 1
+2,changed value,82,699,,,699,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 1
+2,changed value,83,825,,,825,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 3
+2,changed value,84,494,,,494,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'Very helpful staff'
+2,changed value,85,570,,,570,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 2
+2,changed value,86,684,,,684,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 2 -> 5
+2,changed value,87,292,,,292,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 1
+2,changed value,88,472,,,472,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 3
+2,changed value,89,399,,,399,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 4
+2,changed value,90,84,,,84,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'الموظف متعاون'
+2,changed value,91,967,,,967,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 3
+2,changed value,92,634,,,634,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 4
+2,changed value,93,960,,,960,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 4
+2,changed value,94,583,,,583,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 1
+2,changed value,95,559,,,559,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 1
+2,changed value,96,598,,,598,,,True,True,3.95,3.95,True,False,تعليق (اختياري): None -> 'Thank you'
+2,changed value,97,763,,,763,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 4
+2,changed value,98,365,,,365,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 1
+2,changed value,99,781,,,781,,,True,True,3.95,3.95,True,False,تعليق (اختياري): 'الانتظار طويل' -> 'شكراً\nالخدمة سريعة'
+2,changed value,100,290,,,290,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 1
+2,deleted row,1,,93,,,93,,True,True,3.95,3.95,True,False,
+2,deleted row,2,,84,,,84,,True,True,3.95,3.95,True,False,
+2,deleted row,3,,92,,,92,,True,True,3.95,3.95,True,False,
+2,deleted row,4,,967,,,967,,True,True,3.95,3.95,True,False,
+2,deleted row,5,,90,,,90,,True,True,3.95,3.95,True,False,
+2,deleted row,6,,618,,,618,,True,True,3.95,3.95,True,False,
+2,deleted row,7,,722,,,722,,True,True,3.95,3.95,True,False,
+2,deleted row,8,,916,,,916,,True,True,3.95,3.95,True,False,
+2,deleted row,9,,132,,,132,,True,True,3.95,3.95,True,False,
+2,deleted row,10,,306,,,306,,True,True,3.95,3.95,True,False,
+2,deleted row,11,,117,,,117,,True,True,3.95,3.95,True,False,
+2,deleted row,12,,347,,,347,,True,True,3.95,3.95,True,False,
+2,deleted row,13,,333,,,333,,True,True,3.95,3.95,True,False,
+2,deleted row,14,,364,,,364,,True,True,3.95,3.95,True,False,
+2,deleted row,15,,915,,,915,,True,True,3.95,3.95,True,False,
+2,deleted row,16,,806,,,806,,True,True,3.95,3.95,True,False,
+2,deleted row,17,,470,,,470,,True,True,3.95,3.95,True,False,
+2,deleted row,18,,569,,,569,,True,True,3.95,3.95,True,False,
+2,deleted row,19,,429,,,429,,True,True,3.95,3.95,True,False,
+2,deleted row,20,,139,,,139,,True,True,3.95,3.95,True,False,
+2,deleted row,21,,180,,,180,,True,True,3.95,3.95,True,False,
+2,deleted row,22,,517,,,517,,True,True,3.95,3.95,True,False,
+2,deleted row,23,,419,,,419,,True,True,3.95,3.95,True,False,
+2,deleted row,24,,359,,,359,,True,True,3.95,3.95,True,False,
+2,deleted row,25,,537,,,537,,True,True,3.95,3.95,True,False,
+2,deleted row,26,,99,,,99,,True,True,3.95,3.95,True,False,
+2,deleted row,27,,826,,,826,,True,True,3.95,3.95,True,False,
+2,deleted row,28,,381,,,381,,True,True,3.95,3.95,True,False,
+2,deleted row,29,,961,,,961,,True,True,3.95,3.95,True,False,
+2,deleted row,30,,840,,,840,,True,True,3.95,3.95,True,False,
+2,deleted row,31,,134,,,134,,True,True,3.95,3.95,True,False,
+2,deleted row,32,,876,,,876,,True,True,3.95,3.95,True,False,
+2,deleted row,33,,27,,,27,,True,True,3.95,3.95,True,False,
+2,deleted row,34,,809,,,809,,True,True,3.95,3.95,True,False,
+2,deleted row,35,,227,,,227,,True,True,3.95,3.95,True,False,
+2,deleted row,36,,83,,,83,,True,True,3.95,3.95,True,False,
+2,deleted row,37,,582,,,582,,True,True,3.95,3.95,True,False,
+2,deleted row,38,,313,,,313,,True,True,3.95,3.95,True,False,
+2,deleted row,39,,54,,,54,,True,True,3.95,3.95,True,False,
+2,deleted row,40,,164,,,164,,True,True,3.95,3.95,True,False,
+2,deleted row,41,,5,,,5,,True,True,3.95,3.95,True,False,
+2,deleted row,42,,905,,,905,,True,True,3.95,3.95,True,False,
+2,deleted row,43,,376,,,376,,True,True,3.95,3.95,True,False,
+2,deleted row,44,,587,,,587,,True,True,3.95,3.95,True,False,
+2,deleted row,45,,858,,,858,,True,True,3.95,3.95,True,False,
+2,deleted row,46,,47,,,47,,True,True,3.95,3.95,True,False,
+2,deleted row,47,,527,,,527,,True,True,3.95,3.95,True,False,
+2,deleted row,48,,392,,,392,,True,True,3.95,3.95,True,False,
+2,deleted row,49,,667,,,667,,True,True,3.95,3.95,True,False,
+2,deleted row,50,,92,,,92,,True,True,3.95,3.95,True,False,
+2,deleted row,51,,975,,,975,,True,True,3.95,3.95,True,False,
+2,deleted row,52,,888,,,888,,True,True,3.95,3.95,True,False,
+2,deleted row,53,,235,,,235,,True,True,3.95,3.95,True,False,
+2,deleted row,54,,120,,,120,,True,True,3.95,3.95,True,False,
+2,deleted row,55,,209,,,209,,True,True,3.95,3.95,True,False,
+2,deleted row,56,,132,,,132,,True,True,3.95,3.95,True,False,
+2,deleted row,57,,256,,,256,,True,True,3.95,3.95,True,False,
+2,deleted row,58,,96,,,96,,True,True,3.95,3.95,True,False,
+2,deleted row,59,,341,,,341,,True,True,3.95,3.95,True,False,
+2,deleted row,60,,774,,,774,,True,True,3.95,3.95,True,False,
+2,deleted row,61,,161,,,161,,True,True,3.95,3.95,True,False,
+2,deleted row,62,,653,,,653,,True,True,3.95,3.95,True,False,
+2,deleted row,63,,291,,,291,,True,True,3.95,3.95,True,False,
+2,deleted row,64,,248,,,248,,True,True,3.95,3.95,True,False,
+2,deleted row,65,,871,,,871,,True,True,3.95,3.95,True,False,
+2,deleted row,66,,794,,,794,,True,True,3.95,3.95,True,False,
+2,deleted row,67,,947,,,947,,True,True,3.95,3.95,True,False,
+2,deleted row,68,,786,,,786,,True,True,3.95,3.95,True,False,
+2,deleted row,69,,464,,,464,,True,True,3.95,3.95,True,False,
+2,deleted row,70,,115,,,115,,True,True,3.95,3.95,True,False,
+2,deleted row,71,,925,,,925,,True,True,3.95,3.95,True,False,
+2,deleted row,72,,765,,,765,,True,True,3.95,3.95,True,False,
+2,deleted row,73,,381,,,381,,True,True,3.95,3.95,True,False,
+2,deleted row,74,,291,,,291,,True,True,3.95,3.95,True,False,
+2,deleted row,75,,183,,,183,,True,True,3.95,3.95,True,False,
+2,deleted row,76,,512,,,512,,True,True,3.95,3.95,True,False,
+2,deleted row,77,,354,,,354,,True,True,3.95,3.95,True,False,
+2,deleted row,78,,814,,,814,,True,True,3.95,3.95,True,False,
+2,deleted row,79,,100,,,100,,True,True,3.95,3.95,True,False,
+2,deleted row,80,,101,,,101,,True,True,3.95,3.95,True,False,
+2,deleted row,81,,265,,,265,,True,True,3.95,3.95,True,False,
+2,deleted row,82,,80,,,80,,True,True,3.95,3.95,True,False,
+2,deleted row,83,,471,,,471,,True,True,3.95,3.95,True,False,
+2,deleted row,84,,662,,,662,,True,True,3.95,3.95,True,False,
+2,deleted row,85,,832,,,832,,True,True,3.95,3.95,True,False,
+2,deleted row,86,,737,,,737,,True,True,3.95,3.95,True,False,
+2,deleted row,87,,116,,,116,,True,True,3.95,3.95,True,False,
+2,deleted row,88,,320,,,320,,True,True,3.95,3.95,True,False,
+2,deleted row,89,,732,,,732,,True,True,3.95,3.95,True,False,
+2,deleted row,90,,313,,,313,,True,True,3.95,3.95,True,False,
+2,deleted row,91,,461,,,461,,True,True,3.95,3.95,True,False,
+2,deleted row,92,,311,,,311,,True,True,3.95,3.95,True,False,
+2,deleted row,93,,648,,,648,,True,True,3.95,3.95,True,False,
+2,deleted row,94,,593,,,593,,True,True,3.95,3.95,True,False,
+2,deleted row,95,,547,,,547,,True,True,3.95,3.95,True,False,
+2,deleted row,96,,790,,,790,,True,True,3.95,3.95,True,False,
+2,deleted row,97,,388,,,388,,True,True,3.95,3.95,True,False,
+2,deleted row,98,,634,,,634,,True,True,3.95,3.95,True,False,
+2,deleted row,99,,138,,,138,,True,True,3.95,3.95,True,False,
+2,deleted row,100,,203,,,203,,True,True,3.95,3.95,True,False,
+2,inserted row,1,,,900001,,,900001,True,True,3.95,3.95,True,False,at position 665
+2,inserted row,2,,,900002,,,900002,True,True,3.95,3.95,True,False,at position 400
+2,inserted row,3,,,900003,,,900003,True,True,3.95,3.95,True,False,at position 710
+2,inserted row,4,,,900004,,,900004,True,True,3.95,3.95,True,False,at position 221
+2,inserted row,5,,,900005,,,900005,True,True,3.95,3.95,True,False,at position 698
+2,inserted row,6,,,900006,,,900006,True,True,3.95,3.95,True,False,at position 45
+2,inserted row,7,,,900007,,,900007,True,True,3.95,3.95,True,False,at position 171
+2,inserted row,8,,,900008,,,900008,True,True,3.95,3.95,True,False,at position 987
+2,inserted row,9,,,900009,,,900009,True,True,3.95,3.95,True,False,at position 266
+2,inserted row,10,,,900010,,,900010,True,True,3.95,3.95,True,False,at position 15
+2,inserted row,11,,,900011,,,900011,True,True,3.95,3.95,True,False,at position 22
+2,inserted row,12,,,900012,,,900012,True,True,3.95,3.95,True,False,at position 984
+2,inserted row,13,,,900013,,,900013,True,True,3.95,3.95,True,False,at position 137
+2,inserted row,14,,,900014,,,900014,True,True,3.95,3.95,True,False,at position 684
+2,inserted row,15,,,900015,,,900015,True,True,3.95,3.95,True,False,at position 879
+2,inserted row,16,,,900016,,,900016,True,True,3.95,3.95,True,False,at position 587
+2,inserted row,17,,,900017,,,900017,True,True,3.95,3.95,True,False,at position 805
+2,inserted row,18,,,900018,,,900018,True,True,3.95,3.95,True,False,at position 963
+2,inserted row,19,,,900019,,,900019,True,True,3.95,3.95,True,False,at position 554
+2,inserted row,20,,,900020,,,900020,True,True,3.95,3.95,True,False,at position 934
+2,inserted row,21,,,900021,,,900021,True,True,3.95,3.95,True,False,at position 464
+2,inserted row,22,,,900022,,,900022,True,True,3.95,3.95,True,False,at position 185
+2,inserted row,23,,,900023,,,900023,True,True,3.95,3.95,True,False,at position 695
+2,inserted row,24,,,900024,,,900024,True,True,3.95,3.95,True,False,at position 19
+2,inserted row,25,,,900025,,,900025,True,True,3.95,3.95,True,False,at position 285
+2,inserted row,26,,,900026,,,900026,True,True,3.95,3.95,True,False,at position 288
+2,inserted row,27,,,900027,,,900027,True,True,3.95,3.95,True,False,at position 928
+2,inserted row,28,,,900028,,,900028,True,True,3.95,3.95,True,False,at position 147
+2,inserted row,29,,,900029,,,900029,True,True,3.95,3.95,True,False,at position 911
+2,inserted row,30,,,900030,,,900030,True,True,3.95,3.95,True,False,at position 568
+2,inserted row,31,,,900031,,,900031,True,True,3.95,3.95,True,False,at position 651
+2,inserted row,32,,,900032,,,900032,True,True,3.95,3.95,True,False,at position 60
+2,inserted row,33,,,900033,,,900033,True,True,3.95,3.95,True,False,at position 847
+2,inserted row,34,,,900034,,,900034,True,True,3.95,3.95,True,False,at position 537
+2,inserted row,35,,,900035,,,900035,True,True,3.95,3.95,True,False,at position 352
+2,inserted row,36,,,900036,,,900036,True,True,3.95,3.95,True,False,at position 584
+2,inserted row,37,,,900037,,,900037,True,True,3.95,3.95,True,False,at position 969
+2,inserted row,38,,,900038,,,900038,True,True,3.95,3.95,True,False,at position 206
+2,inserted row,39,,,900039,,,900039,True,True,3.95,3.95,True,False,at position 690
+2,inserted row,40,,,900040,,,900040,True,True,3.95,3.95,True,False,at position 171
+2,inserted row,41,,,900041,,,900041,True,True,3.95,3.95,True,False,at position 3
+2,inserted row,42,,,900042,,,900042,True,True,3.95,3.95,True,False,at position 470
+2,inserted row,43,,,900043,,,900043,True,True,3.95,3.95,True,False,at position 204
+2,inserted row,44,,,900044,,,900044,True,True,3.95,3.95,True,False,at position 150
+2,inserted row,45,,,900045,,,900045,True,True,3.95,3.95,True,False,at position 534
+2,inserted row,46,,,900046,,,900046,True,True,3.95,3.95,True,False,at position 385
+2,inserted row,47,,,900047,,,900047,True,True,3.95,3.95,True,False,at position 600
+2,inserted row,48,,,900048,,,900048,True,True,3.95,3.95,True,False,at position 620
+2,inserted row,49,,,900049,,,900049,True,True,3.95,3.95,True,False,at position 660
+2,inserted row,50,,,900050,,,900050,True,True,3.95,3.95,True,False,at position 746
+2,inserted row,51,,,900051,,,900051,True,True,3.95,3.95,True,False,at position 349
+2,inserted row,52,,,900052,,,900052,True,True,3.95,3.95,True,False,at position 580
+2,inserted row,53,,,900053,,,900053,True,True,3.95,3.95,True,False,at position 563
+2,inserted row,54,,,900054,,,900054,True,True,3.95,3.95,True,False,at position 581
+2,inserted row,55,,,900055,,,900055,True,True,3.95,3.95,True,False,at position 819
+2,inserted row,56,,,900056,,,900056,True,True,3.95,3.95,True,False,at position 713
+2,inserted row,57,,,900057,,,900057,True,True,3.95,3.95,True,False,at position 588
+2,inserted row,58,,,900058,,,900058,True,True,3.95,3.95,True,False,at position 815
+2,inserted row,59,,,900059,,,900059,True,True,3.95,3.95,True,False,at position 38
+2,inserted row,60,,,900060,,,900060,True,True,3.95,3.95,True,False,at position 151
+2,inserted row,61,,,900061,,,900061,True,True,3.95,3.95,True,False,at position 387
+2,inserted row,62,,,900062,,,900062,True,True,3.95,3.95,True,False,at position 773
+2,inserted row,63,,,900063,,,900063,True,True,3.95,3.95,True,False,at position 842
+2,inserted row,64,,,900064,,,900064,True,True,3.95,3.95,True,False,at position 498
+2,inserted row,65,,,900065,,,900065,True,True,3.95,3.95,True,False,at position 318
+2,inserted row,66,,,900066,,,900066,True,True,3.95,3.95,True,False,at position 99
+2,inserted row,67,,,900067,,,900067,True,True,3.95,3.95,True,False,at position 894
+2,inserted row,68,,,900068,,,900068,True,True,3.95,3.95,True,False,at position 598
+2,inserted row,69,,,900069,,,900069,True,True,3.95,3.95,True,False,at position 22
+2,inserted row,70,,,900070,,,900070,True,True,3.95,3.95,True,False,at position 54
+2,inserted row,71,,,900071,,,900071,True,True,3.95,3.95,True,False,at position 593
+2,inserted row,72,,,900072,,,900072,True,True,3.95,3.95,True,False,at position 140
+2,inserted row,73,,,900073,,,900073,True,True,3.95,3.95,True,False,at position 921
+2,inserted row,74,,,900074,,,900074,True,True,3.95,3.95,True,False,at position 1
+2,inserted row,75,,,900075,,,900075,True,True,3.95,3.95,True,False,at position 577
+2,inserted row,76,,,900076,,,900076,True,True,3.95,3.95,True,False,at position 588
+2,inserted row,77,,,900077,,,900077,True,True,3.95,3.95,True,False,at position 681
+2,inserted row,78,,,900078,,,900078,True,True,3.95,3.95,True,False,at position 582
+2,inserted row,79,,,900079,,,900079,True,True,3.95,3.95,True,False,at position 277
+2,inserted row,80,,,900080,,,900080,True,True,3.95,3.95,True,False,at position 609
+2,inserted row,81,,,900081,,,900081,True,True,3.95,3.95,True,False,at position 867
+2,inserted row,82,,,900082,,,900082,True,True,3.95,3.95,True,False,at position 780
+2,inserted row,83,,,900083,,,900083,True,True,3.95,3.95,True,False,at position 392
+2,inserted row,84,,,900084,,,900084,True,True,3.95,3.95,True,False,at position 303
+2,inserted row,85,,,900085,,,900085,True,True,3.95,3.95,True,False,at position 173
+2,inserted row,86,,,900086,,,900086,True,True,3.95,3.95,True,False,at position 544
+2,inserted row,87,,,900087,,,900087,True,True,3.95,3.95,True,False,at position 676
+2,inserted row,88,,,900088,,,900088,True,True,3.95,3.95,True,False,at position 944
+2,inserted row,89,,,900089,,,900089,True,True,3.95,3.95,True,False,at position 696
+2,inserted row,90,,,900090,,,900090,True,True,3.95,3.95,True,False,at position 253
+2,inserted row,91,,,900091,,,900091,True,True,3.95,3.95,True,False,at position 128
+2,inserted row,92,,,900092,,,900092,True,True,3.95,3.95,True,False,at position 3
+2,inserted row,93,,,900093,,,900093,True,True,3.95,3.95,True,False,at position 167
+2,inserted row,94,,,900094,,,900094,True,True,3.95,3.95,True,False,at position 86
+2,inserted row,95,,,900095,,,900095,True,True,3.95,3.95,True,False,at position 168
+2,inserted row,96,,,900096,,,900096,True,True,3.95,3.95,True,False,at position 519
+2,inserted row,97,,,900097,,,900097,True,True,3.95,3.95,True,False,at position 922
+2,inserted row,98,,,900098,,,900098,True,True,3.95,3.95,True,False,at position 508
+2,inserted row,99,,,900099,,,900099,True,True,3.95,3.95,True,False,at position 441
+2,inserted row,100,,,900100,,,900100,True,True,3.95,3.95,True,False,at position 133
+2,pair keeping the average,1,254 267,,,254 267,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,2,295 842,,,295 842,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,3,186 320,,,186 320,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,4,372 892,,,372 892,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,5,303 482,,,303 482,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,6,244 328,,,244 328,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,7,603 714,,,603 714,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,8,308 589,,,308 589,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,9,434 813,,,434 813,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,10,24 371,,,24 371,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,11,221 947,,,221 947,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,12,15 820,,,15 820,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,13,320 908,,,320 908,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,14,459 839,,,459 839,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,15,740 904,,,740 904,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,16,210 595,,,210 595,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,17,113 679,,,113 679,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,18,186 8,,,186 8,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,19,275 679,,,275 679,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,20,291 316,,,291 316,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,21,272 520,,,272 520,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,22,536 685,,,536 685,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,23,169 987,,,169 987,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,24,396 966,,,396 966,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,25,25 813,,,25 813,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,26,792 87,,,792 87,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,27,256 628,,,256 628,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,28,831 991,,,831 991,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,29,569 833,,,569 833,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,30,351 616,,,351 616,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,31,270 938,,,270 938,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,32,292 999,,,292 999,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,33,553 750,,,553 750,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,34,807 972,,,807 972,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,35,11 503,,,11 503,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,36,305 681,,,305 681,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,37,198 46,,,198 46,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,38,509 664,,,509 664,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,39,425 669,,,425 669,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,40,503 926,,,503 926,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,41,130 988,,,130 988,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,42,209 94,,,209 94,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,43,5 579,,,5 579,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,44,50 586,,,50 586,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,45,229 908,,,229 908,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,46,385 953,,,385 953,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,47,819 976,,,819 976,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,48,101 949,,,101 949,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,49,446 499,,,446 499,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,50,455 898,,,455 898,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,51,285 846,,,285 846,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,52,345 62,,,345 62,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,53,341 885,,,341 885,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,54,515 980,,,515 980,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,55,730 994,,,730 994,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,56,363 393,,,363 393,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,57,176 832,,,176 832,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,58,751 844,,,751 844,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,59,265 602,,,265 602,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,60,613 746,,,613 746,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,61,169 42,,,169 42,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,62,350 760,,,350 760,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,63,970 988,,,970 988,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,64,13 615,,,13 615,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,65,376 831,,,376 831,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,66,648 65,,,648 65,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,67,401 679,,,401 679,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,68,319 456,,,319 456,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,69,264 501,,,264 501,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,70,521 748,,,521 748,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,71,352 862,,,352 862,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,72,137 544,,,137 544,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,73,396 664,,,396 664,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,74,278 852,,,278 852,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,75,552 939,,,552 939,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,76,61 964,,,61 964,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,77,206 747,,,206 747,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,78,424 723,,,424 723,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,79,104 485,,,104 485,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,80,178 812,,,178 812,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,81,742 874,,,742 874,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,82,592 930,,,592 930,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,83,189 358,,,189 358,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,84,203 635,,,203 635,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,85,132 275,,,132 275,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+2,pair keeping the average,86,41 896,,,41 896,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,87,473 592,,,473 592,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,88,747 931,,,747 931,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,89,32 515,,,32 515,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,90,636 870,,,636 870,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,91,10 67,,,10 67,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,92,27 390,,,27 390,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,93,242 471,,,242 471,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,94,255 804,,,255 804,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,95,105 660,,,105 660,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,96,835 884,,,835 884,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,97,348 951,,,348 951,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,98,762 838,,,762 838,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,pair keeping the average,99,358 807,,,358 807,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+2,pair keeping the average,100,394 743,,,394 743,,,True,True,3.95,3.95,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+2,changed identifier,1,,561,900001,,561,900001,True,True,3.95,3.95,True,False,561 -> 900001
+2,changed identifier,2,,179,900002,,179,900002,True,True,3.95,3.95,True,False,179 -> 900002
+2,changed identifier,3,,663,900003,,663,900003,True,True,3.95,3.95,True,False,663 -> 900003
+2,changed identifier,4,,682,900004,,682,900004,True,True,3.95,3.95,True,False,682 -> 900004
+2,changed identifier,5,,354,900005,,354,900005,True,True,3.95,3.95,True,False,354 -> 900005
+2,changed identifier,6,,660,900006,,660,900006,True,True,3.95,3.95,True,False,660 -> 900006
+2,changed identifier,7,,682,900007,,682,900007,True,True,3.95,3.95,True,False,682 -> 900007
+2,changed identifier,8,,918,900008,,918,900008,True,True,3.95,3.95,True,False,918 -> 900008
+2,changed identifier,9,,492,900009,,492,900009,True,True,3.95,3.95,True,False,492 -> 900009
+2,changed identifier,10,,269,900010,,269,900010,True,True,3.95,3.95,True,False,269 -> 900010
+2,changed identifier,11,,448,900011,,448,900011,True,True,3.95,3.95,True,False,448 -> 900011
+2,changed identifier,12,,756,900012,,756,900012,True,True,3.95,3.95,True,False,756 -> 900012
+2,changed identifier,13,,486,900013,,486,900013,True,True,3.95,3.95,True,False,486 -> 900013
+2,changed identifier,14,,826,900014,,826,900014,True,True,3.95,3.95,True,False,826 -> 900014
+2,changed identifier,15,,310,900015,,310,900015,True,True,3.95,3.95,True,False,310 -> 900015
+2,changed identifier,16,,406,900016,,406,900016,True,True,3.95,3.95,True,False,406 -> 900016
+2,changed identifier,17,,316,900017,,316,900017,True,True,3.95,3.95,True,False,316 -> 900017
+2,changed identifier,18,,801,900018,,801,900018,True,True,3.95,3.95,True,False,801 -> 900018
+2,changed identifier,19,,675,900019,,675,900019,True,True,3.95,3.95,True,False,675 -> 900019
+2,changed identifier,20,,821,900020,,821,900020,True,True,3.95,3.95,True,False,821 -> 900020
+2,changed identifier,21,,621,900021,,621,900021,True,True,3.95,3.95,True,False,621 -> 900021
+2,changed identifier,22,,785,900022,,785,900022,True,True,3.95,3.95,True,False,785 -> 900022
+2,changed identifier,23,,138,900023,,138,900023,True,True,3.95,3.95,True,False,138 -> 900023
+2,changed identifier,24,,126,900024,,126,900024,True,True,3.95,3.95,True,False,126 -> 900024
+2,changed identifier,25,,988,900025,,988,900025,True,True,3.95,3.95,True,False,988 -> 900025
+2,changed identifier,26,,638,900026,,638,900026,True,True,3.95,3.95,True,False,638 -> 900026
+2,changed identifier,27,,873,900027,,873,900027,True,True,3.95,3.95,True,False,873 -> 900027
+2,changed identifier,28,,879,900028,,879,900028,True,True,3.95,3.95,True,False,879 -> 900028
+2,changed identifier,29,,238,900029,,238,900029,True,True,3.95,3.95,True,False,238 -> 900029
+2,changed identifier,30,,878,900030,,878,900030,True,True,3.95,3.95,True,False,878 -> 900030
+2,changed identifier,31,,417,900031,,417,900031,True,True,3.95,3.95,True,False,417 -> 900031
+2,changed identifier,32,,506,900032,,506,900032,True,True,3.95,3.95,True,False,506 -> 900032
+2,changed identifier,33,,609,900033,,609,900033,True,True,3.95,3.95,True,False,609 -> 900033
+2,changed identifier,34,,252,900034,,252,900034,True,True,3.95,3.95,True,False,252 -> 900034
+2,changed identifier,35,,204,900035,,204,900035,True,True,3.95,3.95,True,False,204 -> 900035
+2,changed identifier,36,,720,900036,,720,900036,True,True,3.95,3.95,True,False,720 -> 900036
+2,changed identifier,37,,850,900037,,850,900037,True,True,3.95,3.95,True,False,850 -> 900037
+2,changed identifier,38,,959,900038,,959,900038,True,True,3.95,3.95,True,False,959 -> 900038
+2,changed identifier,39,,959,900039,,959,900039,True,True,3.95,3.95,True,False,959 -> 900039
+2,changed identifier,40,,808,900040,,808,900040,True,True,3.95,3.95,True,False,808 -> 900040
+2,changed identifier,41,,393,900041,,393,900041,True,True,3.95,3.95,True,False,393 -> 900041
+2,changed identifier,42,,700,900042,,700,900042,True,True,3.95,3.95,True,False,700 -> 900042
+2,changed identifier,43,,13,900043,,13,900043,True,True,3.95,3.95,True,False,13 -> 900043
+2,changed identifier,44,,750,900044,,750,900044,True,True,3.95,3.95,True,False,750 -> 900044
+2,changed identifier,45,,614,900045,,614,900045,True,True,3.95,3.95,True,False,614 -> 900045
+2,changed identifier,46,,227,900046,,227,900046,True,True,3.95,3.95,True,False,227 -> 900046
+2,changed identifier,47,,177,900047,,177,900047,True,True,3.95,3.95,True,False,177 -> 900047
+2,changed identifier,48,,885,900048,,885,900048,True,True,3.95,3.95,True,False,885 -> 900048
+2,changed identifier,49,,745,900049,,745,900049,True,True,3.95,3.95,True,False,745 -> 900049
+2,changed identifier,50,,152,900050,,152,900050,True,True,3.95,3.95,True,False,152 -> 900050
+2,changed identifier,51,,613,900051,,613,900051,True,True,3.95,3.95,True,False,613 -> 900051
+2,changed identifier,52,,519,900052,,519,900052,True,True,3.95,3.95,True,False,519 -> 900052
+2,changed identifier,53,,752,900053,,752,900053,True,True,3.95,3.95,True,False,752 -> 900053
+2,changed identifier,54,,342,900054,,342,900054,True,True,3.95,3.95,True,False,342 -> 900054
+2,changed identifier,55,,474,900055,,474,900055,True,True,3.95,3.95,True,False,474 -> 900055
+2,changed identifier,56,,604,900056,,604,900056,True,True,3.95,3.95,True,False,604 -> 900056
+2,changed identifier,57,,611,900057,,611,900057,True,True,3.95,3.95,True,False,611 -> 900057
+2,changed identifier,58,,959,900058,,959,900058,True,True,3.95,3.95,True,False,959 -> 900058
+2,changed identifier,59,,718,900059,,718,900059,True,True,3.95,3.95,True,False,718 -> 900059
+2,changed identifier,60,,219,900060,,219,900060,True,True,3.95,3.95,True,False,219 -> 900060
+2,changed identifier,61,,828,900061,,828,900061,True,True,3.95,3.95,True,False,828 -> 900061
+2,changed identifier,62,,945,900062,,945,900062,True,True,3.95,3.95,True,False,945 -> 900062
+2,changed identifier,63,,17,900063,,17,900063,True,True,3.95,3.95,True,False,17 -> 900063
+2,changed identifier,64,,93,900064,,93,900064,True,True,3.95,3.95,True,False,93 -> 900064
+2,changed identifier,65,,470,900065,,470,900065,True,True,3.95,3.95,True,False,470 -> 900065
+2,changed identifier,66,,938,900066,,938,900066,True,True,3.95,3.95,True,False,938 -> 900066
+2,changed identifier,67,,438,900067,,438,900067,True,True,3.95,3.95,True,False,438 -> 900067
+2,changed identifier,68,,425,900068,,425,900068,True,True,3.95,3.95,True,False,425 -> 900068
+2,changed identifier,69,,620,900069,,620,900069,True,True,3.95,3.95,True,False,620 -> 900069
+2,changed identifier,70,,858,900070,,858,900070,True,True,3.95,3.95,True,False,858 -> 900070
+2,changed identifier,71,,224,900071,,224,900071,True,True,3.95,3.95,True,False,224 -> 900071
+2,changed identifier,72,,194,900072,,194,900072,True,True,3.95,3.95,True,False,194 -> 900072
+2,changed identifier,73,,937,900073,,937,900073,True,True,3.95,3.95,True,False,937 -> 900073
+2,changed identifier,74,,555,900074,,555,900074,True,True,3.95,3.95,True,False,555 -> 900074
+2,changed identifier,75,,405,900075,,405,900075,True,True,3.95,3.95,True,False,405 -> 900075
+2,changed identifier,76,,221,900076,,221,900076,True,True,3.95,3.95,True,False,221 -> 900076
+2,changed identifier,77,,794,900077,,794,900077,True,True,3.95,3.95,True,False,794 -> 900077
+2,changed identifier,78,,834,900078,,834,900078,True,True,3.95,3.95,True,False,834 -> 900078
+2,changed identifier,79,,117,900079,,117,900079,True,True,3.95,3.95,True,False,117 -> 900079
+2,changed identifier,80,,691,900080,,691,900080,True,True,3.95,3.95,True,False,691 -> 900080
+2,changed identifier,81,,329,900081,,329,900081,True,True,3.95,3.95,True,False,329 -> 900081
+2,changed identifier,82,,393,900082,,393,900082,True,True,3.95,3.95,True,False,393 -> 900082
+2,changed identifier,83,,431,900083,,431,900083,True,True,3.95,3.95,True,False,431 -> 900083
+2,changed identifier,84,,262,900084,,262,900084,True,True,3.95,3.95,True,False,262 -> 900084
+2,changed identifier,85,,763,900085,,763,900085,True,True,3.95,3.95,True,False,763 -> 900085
+2,changed identifier,86,,294,900086,,294,900086,True,True,3.95,3.95,True,False,294 -> 900086
+2,changed identifier,87,,577,900087,,577,900087,True,True,3.95,3.95,True,False,577 -> 900087
+2,changed identifier,88,,564,900088,,564,900088,True,True,3.95,3.95,True,False,564 -> 900088
+2,changed identifier,89,,13,900089,,13,900089,True,True,3.95,3.95,True,False,13 -> 900089
+2,changed identifier,90,,845,900090,,845,900090,True,True,3.95,3.95,True,False,845 -> 900090
+2,changed identifier,91,,965,900091,,965,900091,True,True,3.95,3.95,True,False,965 -> 900091
+2,changed identifier,92,,51,900092,,51,900092,True,True,3.95,3.95,True,False,51 -> 900092
+2,changed identifier,93,,319,900093,,319,900093,True,True,3.95,3.95,True,False,319 -> 900093
+2,changed identifier,94,,623,900094,,623,900094,True,True,3.95,3.95,True,False,623 -> 900094
+2,changed identifier,95,,149,900095,,149,900095,True,True,3.95,3.95,True,False,149 -> 900095
+2,changed identifier,96,,403,900096,,403,900096,True,True,3.95,3.95,True,False,403 -> 900096
+2,changed identifier,97,,178,900097,,178,900097,True,True,3.95,3.95,True,False,178 -> 900097
+2,changed identifier,98,,802,900098,,802,900098,True,True,3.95,3.95,True,False,802 -> 900098
+2,changed identifier,99,,794,900099,,794,900099,True,True,3.95,3.95,True,False,794 -> 900099
+2,changed identifier,100,,838,900100,,838,900100,True,True,3.95,3.95,True,False,838 -> 900100
+2,changed date,1,660,,,660,,,True,True,3.95,3.95,True,False,"shifted -1 day, 11:01:00"
+2,changed date,2,924,,,924,,,True,True,3.95,3.95,True,False,"shifted 1 day, 6:32:00"
+2,changed date,3,582,,,582,,,True,True,3.95,3.95,True,False,shifted 18:03:00
+2,changed date,4,116,,,116,,,True,True,3.95,3.95,True,False,"shifted 1 day, 18:39:00"
+2,changed date,5,259,,,259,,,True,True,3.95,3.95,True,False,"shifted 1 day, 2:20:00"
+2,changed date,6,32,,,32,,,True,True,3.95,3.95,True,False,"shifted -2 days, 19:52:00"
+2,changed date,7,400,,,400,,,True,True,3.95,3.95,True,False,"shifted -3 days, 8:11:00"
+2,changed date,8,157,,,157,,,True,True,3.95,3.95,True,False,"shifted 2 days, 0:47:00"
+2,changed date,9,779,,,779,,,True,True,3.95,3.95,True,False,"shifted -1 day, 1:23:00"
+2,changed date,10,235,,,235,,,True,True,3.95,3.95,True,False,"shifted 2 days, 22:23:00"
+2,changed date,11,237,,,237,,,True,True,3.95,3.95,True,False,"shifted -1 day, 0:35:00"
+2,changed date,12,622,,,622,,,True,True,3.95,3.95,True,False,"shifted -2 days, 20:20:00"
+2,changed date,13,138,,,138,,,True,True,3.95,3.95,True,False,shifted 0:11:00
+2,changed date,14,731,,,731,,,True,True,3.95,3.95,True,False,"shifted -2 days, 10:40:00"
+2,changed date,15,98,,,98,,,True,True,3.95,3.95,True,False,"shifted -3 days, 18:00:00"
+2,changed date,16,685,,,685,,,True,True,3.95,3.95,True,False,"shifted -3 days, 18:47:00"
+2,changed date,17,776,,,776,,,True,True,3.95,3.95,True,False,"shifted -2 days, 18:14:00"
+2,changed date,18,756,,,756,,,True,True,3.95,3.95,True,False,"shifted -3 days, 17:25:00"
+2,changed date,19,52,,,52,,,True,True,3.95,3.95,True,False,shifted 11:25:00
+2,changed date,20,48,,,48,,,True,True,3.95,3.95,True,False,"shifted 2 days, 7:30:00"
+2,changed date,21,90,,,90,,,True,True,3.95,3.95,True,False,shifted 1:40:00
+2,changed date,22,951,,,951,,,True,True,3.95,3.95,True,False,"shifted -3 days, 15:55:00"
+2,changed date,23,954,,,954,,,True,True,3.95,3.95,True,False,"shifted -1 day, 8:20:00"
+2,changed date,24,367,,,367,,,True,True,3.95,3.95,True,False,"shifted -2 days, 3:11:00"
+2,changed date,25,55,,,55,,,True,True,3.95,3.95,True,False,"shifted -2 days, 16:47:00"
+2,changed date,26,424,,,424,,,True,True,3.95,3.95,True,False,shifted 8:11:00
+2,changed date,27,854,,,854,,,True,True,3.95,3.95,True,False,"shifted -3 days, 21:03:00"
+2,changed date,28,367,,,367,,,True,True,3.95,3.95,True,False,"shifted -2 days, 23:16:00"
+2,changed date,29,563,,,563,,,True,True,3.95,3.95,True,False,"shifted -3 days, 13:23:00"
+2,changed date,30,595,,,595,,,True,True,3.95,3.95,True,False,shifted 3:12:00
+2,changed date,31,193,,,193,,,True,True,3.95,3.95,True,False,"shifted 2 days, 2:12:00"
+2,changed date,32,948,,,948,,,True,True,3.95,3.95,True,False,"shifted -1 day, 22:17:00"
+2,changed date,33,511,,,511,,,True,True,3.95,3.95,True,False,"shifted 2 days, 5:12:00"
+2,changed date,34,498,,,498,,,True,True,3.95,3.95,True,False,"shifted -1 day, 21:52:00"
+2,changed date,35,243,,,243,,,True,True,3.95,3.95,True,False,"shifted -3 days, 7:01:00"
+2,changed date,36,219,,,219,,,True,True,3.95,3.95,True,False,"shifted -2 days, 6:55:00"
+2,changed date,37,553,,,553,,,True,True,3.95,3.95,True,False,shifted 4:32:00
+2,changed date,38,827,,,827,,,True,True,3.95,3.95,True,False,"shifted -1 day, 21:16:00"
+2,changed date,39,870,,,870,,,True,True,3.95,3.95,True,False,"shifted 1 day, 10:25:00"
+2,changed date,40,478,,,478,,,True,True,3.95,3.95,True,False,"shifted 2 days, 3:19:00"
+2,changed date,41,749,,,749,,,True,True,3.95,3.95,True,False,"shifted 2 days, 11:57:00"
+2,changed date,42,20,,,20,,,True,True,3.95,3.95,True,False,"shifted -2 days, 22:07:00"
+2,changed date,43,149,,,149,,,True,True,3.95,3.95,True,False,"shifted -3 days, 14:27:00"
+2,changed date,44,975,,,975,,,True,True,3.95,3.95,True,False,"shifted -2 days, 22:58:00"
+2,changed date,45,398,,,398,,,True,True,3.95,3.95,True,False,"shifted -2 days, 7:21:00"
+2,changed date,46,51,,,51,,,True,True,3.95,3.95,True,False,"shifted 2 days, 13:09:00"
+2,changed date,47,158,,,158,,,True,True,3.95,3.95,True,False,"shifted -2 days, 7:56:00"
+2,changed date,48,586,,,586,,,True,True,3.95,3.95,True,False,"shifted -2 days, 12:32:00"
+2,changed date,49,15,,,15,,,True,True,3.95,3.95,True,False,"shifted -2 days, 12:08:00"
+2,changed date,50,414,,,414,,,True,True,3.95,3.95,True,False,"shifted 1 day, 8:39:00"
+2,changed date,51,172,,,172,,,True,True,3.95,3.95,True,False,"shifted 2 days, 20:33:00"
+2,changed date,52,857,,,857,,,True,True,3.95,3.95,True,False,"shifted -2 days, 9:38:00"
+2,changed date,53,87,,,87,,,True,True,3.95,3.95,True,False,"shifted -1 day, 16:36:00"
+2,changed date,54,283,,,283,,,True,True,3.95,3.95,True,False,"shifted 1 day, 2:17:00"
+2,changed date,55,460,,,460,,,True,True,3.95,3.95,True,False,shifted 16:34:00
+2,changed date,56,859,,,859,,,True,True,3.95,3.95,True,False,"shifted -2 days, 16:44:00"
+2,changed date,57,998,,,998,,,True,True,3.95,3.95,True,False,shifted 12:32:00
+2,changed date,58,668,,,668,,,True,True,3.95,3.95,True,False,"shifted 2 days, 14:54:00"
+2,changed date,59,763,,,763,,,True,True,3.95,3.95,True,False,"shifted 2 days, 1:49:00"
+2,changed date,60,973,,,973,,,True,True,3.95,3.95,True,False,shifted 17:38:00
+2,changed date,61,113,,,113,,,True,True,3.95,3.95,True,False,"shifted -3 days, 11:58:00"
+2,changed date,62,511,,,511,,,True,True,3.95,3.95,True,False,"shifted 1 day, 7:26:00"
+2,changed date,63,400,,,400,,,True,True,3.95,3.95,True,False,"shifted -3 days, 16:52:00"
+2,changed date,64,804,,,804,,,True,True,3.95,3.95,True,False,shifted 22:24:00
+2,changed date,65,403,,,403,,,True,True,3.95,3.95,True,False,"shifted 1 day, 3:10:00"
+2,changed date,66,867,,,867,,,True,True,3.95,3.95,True,False,shifted 0:22:00
+2,changed date,67,232,,,232,,,True,True,3.95,3.95,True,False,"shifted 1 day, 0:02:00"
+2,changed date,68,285,,,285,,,True,True,3.95,3.95,True,False,"shifted -2 days, 13:00:00"
+2,changed date,69,413,,,413,,,True,True,3.95,3.95,True,False,"shifted -1 day, 4:27:00"
+2,changed date,70,889,,,889,,,True,True,3.95,3.95,True,False,"shifted -2 days, 14:34:00"
+2,changed date,71,436,,,436,,,True,True,3.95,3.95,True,False,"shifted 2 days, 8:56:00"
+2,changed date,72,916,,,916,,,True,True,3.95,3.95,True,False,"shifted 2 days, 18:19:00"
+2,changed date,73,24,,,24,,,True,True,3.95,3.95,True,False,shifted 14:11:00
+2,changed date,74,252,,,252,,,True,True,3.95,3.95,True,False,shifted 7:39:00
+2,changed date,75,388,,,388,,,True,True,3.95,3.95,True,False,"shifted -3 days, 19:23:00"
+2,changed date,76,450,,,450,,,True,True,3.95,3.95,True,False,shifted 6:00:00
+2,changed date,77,925,,,925,,,True,True,3.95,3.95,True,False,shifted 2:59:00
+2,changed date,78,693,,,693,,,True,True,3.95,3.95,True,False,"shifted -2 days, 3:22:00"
+2,changed date,79,560,,,560,,,True,True,3.95,3.95,True,False,shifted 11:14:00
+2,changed date,80,897,,,897,,,True,True,3.95,3.95,True,False,"shifted 2 days, 1:02:00"
+2,changed date,81,450,,,450,,,True,True,3.95,3.95,True,False,"shifted 1 day, 18:41:00"
+2,changed date,82,603,,,603,,,True,True,3.95,3.95,True,False,"shifted -2 days, 3:06:00"
+2,changed date,83,519,,,519,,,True,True,3.95,3.95,True,False,shifted 3:19:00
+2,changed date,84,903,,,903,,,True,True,3.95,3.95,True,False,"shifted -2 days, 23:19:00"
+2,changed date,85,362,,,362,,,True,True,3.95,3.95,True,False,"shifted 2 days, 13:03:00"
+2,changed date,86,6,,,6,,,True,True,3.95,3.95,True,False,shifted 14:00:00
+2,changed date,87,569,,,569,,,True,True,3.95,3.95,True,False,"shifted -1 day, 10:54:00"
+2,changed date,88,499,,,499,,,True,True,3.95,3.95,True,False,"shifted -3 days, 11:37:00"
+2,changed date,89,395,,,395,,,True,True,3.95,3.95,True,False,"shifted 1 day, 18:57:00"
+2,changed date,90,987,,,987,,,True,True,3.95,3.95,True,False,"shifted -1 day, 3:36:00"
+2,changed date,91,274,,,274,,,True,True,3.95,3.95,True,False,shifted 17:15:00
+2,changed date,92,499,,,499,,,True,True,3.95,3.95,True,False,"shifted -2 days, 6:47:00"
+2,changed date,93,159,,,159,,,True,True,3.95,3.95,True,False,"shifted -3 days, 8:54:00"
+2,changed date,94,824,,,824,,,True,True,3.95,3.95,True,False,"shifted 2 days, 14:05:00"
+2,changed date,95,803,,,803,,,True,True,3.95,3.95,True,False,"shifted -3 days, 7:50:00"
+2,changed date,96,132,,,132,,,True,True,3.95,3.95,True,False,"shifted -3 days, 7:49:00"
+2,changed date,97,438,,,438,,,True,True,3.95,3.95,True,False,"shifted 2 days, 0:28:00"
+2,changed date,98,969,,,969,,,True,True,3.95,3.95,True,False,"shifted -1 day, 13:43:00"
+2,changed date,99,570,,,570,,,True,True,3.95,3.95,True,False,"shifted 1 day, 17:47:00"
+2,changed date,100,961,,,961,,,True,True,3.95,3.95,True,False,"shifted -3 days, 9:35:00"
+3,changed value,1,3096,,,3096,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 3
+3,changed value,2,4637,,,4637,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 3
+3,changed value,3,2941,,,2941,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 3
+3,changed value,4,3558,,,3558,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 5
+3,changed value,5,45,,,45,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 1
+3,changed value,6,3913,,,3913,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 1 -> 5
+3,changed value,7,2152,,,2152,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 4
+3,changed value,8,4429,,,4429,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 3
+3,changed value,9,3562,,,3562,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+3,changed value,10,3232,,,3232,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 5
+3,changed value,11,4859,,,4859,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'الخدمة ممتازة'
+3,changed value,12,3367,,,3367,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'الخدمة ممتازة'
+3,changed value,13,3754,,,3754,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 5
+3,changed value,14,3705,,,3705,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 4
+3,changed value,15,4655,,,4655,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 4
+3,changed value,16,2315,,,2315,,,True,True,3.93,3.93,True,False,تعليق (اختياري): '  الخدمة جيدة  ' -> 'شكراً\nالخدمة سريعة'
+3,changed value,17,1555,,,1555,,,True,True,3.93,3.93,True,False,تعليق (اختياري): 'Good  but  slow' -> 'الموظف متعاون'
+3,changed value,18,3735,,,3735,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+3,changed value,19,2718,,,2718,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 1
+3,changed value,20,4779,,,4779,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'شكراً لكم'
+3,changed value,21,2658,,,2658,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 2 -> 1
+3,changed value,22,754,,,754,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 4
+3,changed value,23,2046,,,2046,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 3
+3,changed value,24,4711,,,4711,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 5
+3,changed value,25,4905,,,4905,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 3
+3,changed value,26,3685,,,3685,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'الموظف متعاون'
+3,changed value,27,3573,,,3573,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 1
+3,changed value,28,3015,,,3015,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'الموظف متعاون'
+3,changed value,29,1109,,,1109,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 2
+3,changed value,30,1569,,,1569,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 2 -> 4
+3,changed value,31,305,,,305,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 2
+3,changed value,32,2412,,,2412,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 4
+3,changed value,33,305,,,305,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 2
+3,changed value,34,2718,,,2718,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 2
+3,changed value,35,3471,,,3471,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+3,changed value,36,3506,,,3506,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 5
+3,changed value,37,1691,,,1691,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 1
+3,changed value,38,2608,,,2608,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'Good  but  slow'
+3,changed value,39,1183,,,1183,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 4
+3,changed value,40,1447,,,1447,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 4
+3,changed value,41,888,,,888,,,True,True,3.93,3.93,True,False,تعليق (اختياري): 'Nice people\nThank you ' -> 'شكراً\nالخدمة سريعة'
+3,changed value,42,2772,,,2772,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 5
+3,changed value,43,3539,,,3539,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 2
+3,changed value,44,4563,,,4563,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 2 -> 3
+3,changed value,45,3988,,,3988,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'الخدمة ممتازة'
+3,changed value,46,1841,,,1841,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+3,changed value,47,1673,,,1673,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 3
+3,changed value,48,1598,,,1598,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 5
+3,changed value,49,1077,,,1077,,,True,True,3.93,3.93,True,False,تعليق (اختياري): 'Thank you' -> 'شكراً\nالخدمة سريعة'
+3,changed value,50,4178,,,4178,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 1
+3,changed value,51,623,,,623,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 3
+3,changed value,52,1533,,,1533,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 2
+3,changed value,53,4962,,,4962,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'Thank you'
+3,changed value,54,4608,,,4608,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 2
+3,changed value,55,2105,,,2105,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'شكراً\nالخدمة سريعة'
+3,changed value,56,1055,,,1055,,,True,True,3.93,3.93,True,False,تعليق (اختياري): 'Good  but  slow' -> 'Too slow'
+3,changed value,57,4795,,,4795,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 1
+3,changed value,58,4002,,,4002,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'Good service'
+3,changed value,59,464,,,464,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 1
+3,changed value,60,4156,,,4156,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 1
+3,changed value,61,4496,,,4496,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 1
+3,changed value,62,375,,,375,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'Thank you'
+3,changed value,63,3565,,,3565,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 2
+3,changed value,64,4966,,,4966,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 1
+3,changed value,65,2926,,,2926,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 3
+3,changed value,66,1861,,,1861,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 5
+3,changed value,67,4574,,,4574,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 1
+3,changed value,68,46,,,46,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'Thank you'
+3,changed value,69,4963,,,4963,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 2
+3,changed value,70,2586,,,2586,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 3 -> 5
+3,changed value,71,2237,,,2237,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 5
+3,changed value,72,1590,,,1590,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 1
+3,changed value,73,2387,,,2387,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> '  الخدمة جيدة  '
+3,changed value,74,3327,,,3327,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 2
+3,changed value,75,1144,,,1144,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'أتمنى سرعة الرد'
+3,changed value,76,4308,,,4308,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+3,changed value,77,2775,,,2775,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'شكراً\nالخدمة سريعة'
+3,changed value,78,720,,,720,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 2
+3,changed value,79,3919,,,3919,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 5
+3,changed value,80,2287,,,2287,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 5 -> 1
+3,changed value,81,1883,,,1883,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 1
+3,changed value,82,3563,,,3563,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 1
+3,changed value,83,853,,,853,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 2
+3,changed value,84,3146,,,3146,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'Good  but  slow'
+3,changed value,85,2233,,,2233,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 4 -> 3
+3,changed value,86,1714,,,1714,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 2 -> 1
+3,changed value,87,167,,,167,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 3 -> 4
+3,changed value,88,278,,,278,,,True,True,3.93,3.93,True,False,تعليق (اختياري): 'أتمنى سرعة الرد' -> 'Very helpful staff'
+3,changed value,89,4461,,,4461,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 3
+3,changed value,90,2278,,,2278,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'Good service'
+3,changed value,91,254,,,254,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 3 -> 5
+3,changed value,92,1617,,,1617,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 1
+3,changed value,93,3662,,,3662,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 2
+3,changed value,94,565,,,565,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: 5 -> 3
+3,changed value,95,4490,,,4490,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 4 -> 3
+3,changed value,96,3642,,,3642,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 1 -> 3
+3,changed value,97,786,,,786,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 5 -> 1
+3,changed value,98,2515,,,2515,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: 2 -> 3
+3,changed value,99,2051,,,2051,,,True,True,3.93,3.93,True,False,تعليق (اختياري): None -> 'الموظف متعاون'
+3,changed value,100,4256,,,4256,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: 4 -> 5
+3,deleted row,1,,434,,,434,,True,True,3.93,3.93,True,False,
+3,deleted row,2,,2150,,,2150,,True,True,3.93,3.93,True,False,
+3,deleted row,3,,2400,,,2400,,True,True,3.93,3.93,True,False,
+3,deleted row,4,,4463,,,4463,,True,True,3.93,3.93,True,False,
+3,deleted row,5,,343,,,343,,True,True,3.93,3.93,True,False,
+3,deleted row,6,,2458,,,2458,,True,True,3.93,3.93,True,False,
+3,deleted row,7,,3474,,,3474,,True,True,3.93,3.93,True,False,
+3,deleted row,8,,2883,,,2883,,True,True,3.93,3.93,True,False,
+3,deleted row,9,,2421,,,2421,,True,True,3.93,3.93,True,False,
+3,deleted row,10,,3280,,,3280,,True,True,3.93,3.93,True,False,
+3,deleted row,11,,145,,,145,,True,True,3.93,3.93,True,False,
+3,deleted row,12,,2088,,,2088,,True,True,3.93,3.93,True,False,
+3,deleted row,13,,3123,,,3123,,True,True,3.93,3.93,True,False,
+3,deleted row,14,,3410,,,3410,,True,True,3.93,3.93,True,False,
+3,deleted row,15,,3899,,,3899,,True,True,3.93,3.93,True,False,
+3,deleted row,16,,3392,,,3392,,True,True,3.93,3.93,True,False,
+3,deleted row,17,,3350,,,3350,,True,True,3.93,3.93,True,False,
+3,deleted row,18,,619,,,619,,True,True,3.93,3.93,True,False,
+3,deleted row,19,,3504,,,3504,,True,True,3.93,3.93,True,False,
+3,deleted row,20,,210,,,210,,True,True,3.93,3.93,True,False,
+3,deleted row,21,,3218,,,3218,,True,True,3.93,3.93,True,False,
+3,deleted row,22,,3045,,,3045,,True,True,3.93,3.93,True,False,
+3,deleted row,23,,182,,,182,,True,True,3.93,3.93,True,False,
+3,deleted row,24,,3008,,,3008,,True,True,3.93,3.93,True,False,
+3,deleted row,25,,3758,,,3758,,True,True,3.93,3.93,True,False,
+3,deleted row,26,,1338,,,1338,,True,True,3.93,3.93,True,False,
+3,deleted row,27,,4982,,,4982,,True,True,3.93,3.93,True,False,
+3,deleted row,28,,2840,,,2840,,True,True,3.93,3.93,True,False,
+3,deleted row,29,,3133,,,3133,,True,True,3.93,3.93,True,False,
+3,deleted row,30,,629,,,629,,True,True,3.93,3.93,True,False,
+3,deleted row,31,,572,,,572,,True,True,3.93,3.93,True,False,
+3,deleted row,32,,3821,,,3821,,True,True,3.93,3.93,True,False,
+3,deleted row,33,,3044,,,3044,,True,True,3.93,3.93,True,False,
+3,deleted row,34,,4797,,,4797,,True,True,3.93,3.93,True,False,
+3,deleted row,35,,1710,,,1710,,True,True,3.93,3.93,True,False,
+3,deleted row,36,,2222,,,2222,,True,True,3.93,3.93,True,False,
+3,deleted row,37,,1033,,,1033,,True,True,3.93,3.93,True,False,
+3,deleted row,38,,736,,,736,,True,True,3.93,3.93,True,False,
+3,deleted row,39,,2434,,,2434,,True,True,3.93,3.93,True,False,
+3,deleted row,40,,1023,,,1023,,True,True,3.93,3.93,True,False,
+3,deleted row,41,,2658,,,2658,,True,True,3.93,3.93,True,False,
+3,deleted row,42,,4543,,,4543,,True,True,3.93,3.93,True,False,
+3,deleted row,43,,873,,,873,,True,True,3.93,3.93,True,False,
+3,deleted row,44,,2470,,,2470,,True,True,3.93,3.93,True,False,
+3,deleted row,45,,4737,,,4737,,True,True,3.93,3.93,True,False,
+3,deleted row,46,,4881,,,4881,,True,True,3.93,3.93,True,False,
+3,deleted row,47,,4407,,,4407,,True,True,3.93,3.93,True,False,
+3,deleted row,48,,1485,,,1485,,True,True,3.93,3.93,True,False,
+3,deleted row,49,,1231,,,1231,,True,True,3.93,3.93,True,False,
+3,deleted row,50,,4722,,,4722,,True,True,3.93,3.93,True,False,
+3,deleted row,51,,91,,,91,,True,True,3.93,3.93,True,False,
+3,deleted row,52,,10,,,10,,True,True,3.93,3.93,True,False,
+3,deleted row,53,,2381,,,2381,,True,True,3.93,3.93,True,False,
+3,deleted row,54,,3663,,,3663,,True,True,3.93,3.93,True,False,
+3,deleted row,55,,1970,,,1970,,True,True,3.93,3.93,True,False,
+3,deleted row,56,,2767,,,2767,,True,True,3.93,3.93,True,False,
+3,deleted row,57,,2488,,,2488,,True,True,3.93,3.93,True,False,
+3,deleted row,58,,3093,,,3093,,True,True,3.93,3.93,True,False,
+3,deleted row,59,,1023,,,1023,,True,True,3.93,3.93,True,False,
+3,deleted row,60,,2983,,,2983,,True,True,3.93,3.93,True,False,
+3,deleted row,61,,109,,,109,,True,True,3.93,3.93,True,False,
+3,deleted row,62,,495,,,495,,True,True,3.93,3.93,True,False,
+3,deleted row,63,,4500,,,4500,,True,True,3.93,3.93,True,False,
+3,deleted row,64,,3343,,,3343,,True,True,3.93,3.93,True,False,
+3,deleted row,65,,3516,,,3516,,True,True,3.93,3.93,True,False,
+3,deleted row,66,,1182,,,1182,,True,True,3.93,3.93,True,False,
+3,deleted row,67,,1730,,,1730,,True,True,3.93,3.93,True,False,
+3,deleted row,68,,4396,,,4396,,True,True,3.93,3.93,True,False,
+3,deleted row,69,,3227,,,3227,,True,True,3.93,3.93,True,False,
+3,deleted row,70,,1837,,,1837,,True,True,3.93,3.93,True,False,
+3,deleted row,71,,1583,,,1583,,True,True,3.93,3.93,True,False,
+3,deleted row,72,,4034,,,4034,,True,True,3.93,3.93,True,False,
+3,deleted row,73,,2611,,,2611,,True,True,3.93,3.93,True,False,
+3,deleted row,74,,3966,,,3966,,True,True,3.93,3.93,True,False,
+3,deleted row,75,,738,,,738,,True,True,3.93,3.93,True,False,
+3,deleted row,76,,1339,,,1339,,True,True,3.93,3.93,True,False,
+3,deleted row,77,,4761,,,4761,,True,True,3.93,3.93,True,False,
+3,deleted row,78,,2737,,,2737,,True,True,3.93,3.93,True,False,
+3,deleted row,79,,811,,,811,,True,True,3.93,3.93,True,False,
+3,deleted row,80,,2920,,,2920,,True,True,3.93,3.93,True,False,
+3,deleted row,81,,4423,,,4423,,True,True,3.93,3.93,True,False,
+3,deleted row,82,,517,,,517,,True,True,3.93,3.93,True,False,
+3,deleted row,83,,769,,,769,,True,True,3.93,3.93,True,False,
+3,deleted row,84,,3585,,,3585,,True,True,3.93,3.93,True,False,
+3,deleted row,85,,2388,,,2388,,True,True,3.93,3.93,True,False,
+3,deleted row,86,,672,,,672,,True,True,3.93,3.93,True,False,
+3,deleted row,87,,3016,,,3016,,True,True,3.93,3.93,True,False,
+3,deleted row,88,,2868,,,2868,,True,True,3.93,3.93,True,False,
+3,deleted row,89,,868,,,868,,True,True,3.93,3.93,True,False,
+3,deleted row,90,,4182,,,4182,,True,True,3.93,3.93,True,False,
+3,deleted row,91,,1018,,,1018,,True,True,3.93,3.93,True,False,
+3,deleted row,92,,2357,,,2357,,True,True,3.93,3.93,True,False,
+3,deleted row,93,,4989,,,4989,,True,True,3.93,3.93,True,False,
+3,deleted row,94,,3255,,,3255,,True,True,3.93,3.93,True,False,
+3,deleted row,95,,564,,,564,,True,True,3.93,3.93,True,False,
+3,deleted row,96,,4689,,,4689,,True,True,3.93,3.93,True,False,
+3,deleted row,97,,2973,,,2973,,True,True,3.93,3.93,True,False,
+3,deleted row,98,,4874,,,4874,,True,True,3.93,3.93,True,False,
+3,deleted row,99,,3274,,,3274,,True,True,3.93,3.93,True,False,
+3,deleted row,100,,2954,,,2954,,True,True,3.93,3.93,True,False,
+3,inserted row,1,,,900001,,,900001,True,True,3.93,3.93,True,False,at position 2381
+3,inserted row,2,,,900002,,,900002,True,True,3.93,3.93,True,False,at position 214
+3,inserted row,3,,,900003,,,900003,True,True,3.93,3.93,True,False,at position 653
+3,inserted row,4,,,900004,,,900004,True,True,3.93,3.93,True,False,at position 752
+3,inserted row,5,,,900005,,,900005,True,True,3.93,3.93,True,False,at position 2343
+3,inserted row,6,,,900006,,,900006,True,True,3.93,3.93,True,False,at position 2379
+3,inserted row,7,,,900007,,,900007,True,True,3.93,3.93,True,False,at position 1448
+3,inserted row,8,,,900008,,,900008,True,True,3.93,3.93,True,False,at position 1717
+3,inserted row,9,,,900009,,,900009,True,True,3.93,3.93,True,False,at position 1045
+3,inserted row,10,,,900010,,,900010,True,True,3.93,3.93,True,False,at position 4060
+3,inserted row,11,,,900011,,,900011,True,True,3.93,3.93,True,False,at position 4344
+3,inserted row,12,,,900012,,,900012,True,True,3.93,3.93,True,False,at position 4914
+3,inserted row,13,,,900013,,,900013,True,True,3.93,3.93,True,False,at position 3
+3,inserted row,14,,,900014,,,900014,True,True,3.93,3.93,True,False,at position 2254
+3,inserted row,15,,,900015,,,900015,True,True,3.93,3.93,True,False,at position 3652
+3,inserted row,16,,,900016,,,900016,True,True,3.93,3.93,True,False,at position 341
+3,inserted row,17,,,900017,,,900017,True,True,3.93,3.93,True,False,at position 3603
+3,inserted row,18,,,900018,,,900018,True,True,3.93,3.93,True,False,at position 875
+3,inserted row,19,,,900019,,,900019,True,True,3.93,3.93,True,False,at position 772
+3,inserted row,20,,,900020,,,900020,True,True,3.93,3.93,True,False,at position 4490
+3,inserted row,21,,,900021,,,900021,True,True,3.93,3.93,True,False,at position 4643
+3,inserted row,22,,,900022,,,900022,True,True,3.93,3.93,True,False,at position 319
+3,inserted row,23,,,900023,,,900023,True,True,3.93,3.93,True,False,at position 1285
+3,inserted row,24,,,900024,,,900024,True,True,3.93,3.93,True,False,at position 1168
+3,inserted row,25,,,900025,,,900025,True,True,3.93,3.93,True,False,at position 3320
+3,inserted row,26,,,900026,,,900026,True,True,3.93,3.93,True,False,at position 1446
+3,inserted row,27,,,900027,,,900027,True,True,3.93,3.93,True,False,at position 2396
+3,inserted row,28,,,900028,,,900028,True,True,3.93,3.93,True,False,at position 2149
+3,inserted row,29,,,900029,,,900029,True,True,3.93,3.93,True,False,at position 1424
+3,inserted row,30,,,900030,,,900030,True,True,3.93,3.93,True,False,at position 1717
+3,inserted row,31,,,900031,,,900031,True,True,3.93,3.93,True,False,at position 4053
+3,inserted row,32,,,900032,,,900032,True,True,3.93,3.93,True,False,at position 1057
+3,inserted row,33,,,900033,,,900033,True,True,3.93,3.93,True,False,at position 2979
+3,inserted row,34,,,900034,,,900034,True,True,3.93,3.93,True,False,at position 1762
+3,inserted row,35,,,900035,,,900035,True,True,3.93,3.93,True,False,at position 948
+3,inserted row,36,,,900036,,,900036,True,True,3.93,3.93,True,False,at position 1138
+3,inserted row,37,,,900037,,,900037,True,True,3.93,3.93,True,False,at position 1454
+3,inserted row,38,,,900038,,,900038,True,True,3.93,3.93,True,False,at position 4436
+3,inserted row,39,,,900039,,,900039,True,True,3.93,3.93,True,False,at position 3127
+3,inserted row,40,,,900040,,,900040,True,True,3.93,3.93,True,False,at position 3193
+3,inserted row,41,,,900041,,,900041,True,True,3.93,3.93,True,False,at position 2279
+3,inserted row,42,,,900042,,,900042,True,True,3.93,3.93,True,False,at position 914
+3,inserted row,43,,,900043,,,900043,True,True,3.93,3.93,True,False,at position 3788
+3,inserted row,44,,,900044,,,900044,True,True,3.93,3.93,True,False,at position 3545
+3,inserted row,45,,,900045,,,900045,True,True,3.93,3.93,True,False,at position 747
+3,inserted row,46,,,900046,,,900046,True,True,3.93,3.93,True,False,at position 119
+3,inserted row,47,,,900047,,,900047,True,True,3.93,3.93,True,False,at position 3254
+3,inserted row,48,,,900048,,,900048,True,True,3.93,3.93,True,False,at position 2221
+3,inserted row,49,,,900049,,,900049,True,True,3.93,3.93,True,False,at position 3597
+3,inserted row,50,,,900050,,,900050,True,True,3.93,3.93,True,False,at position 2037
+3,inserted row,51,,,900051,,,900051,True,True,3.93,3.93,True,False,at position 4363
+3,inserted row,52,,,900052,,,900052,True,True,3.93,3.93,True,False,at position 532
+3,inserted row,53,,,900053,,,900053,True,True,3.93,3.93,True,False,at position 702
+3,inserted row,54,,,900054,,,900054,True,True,3.93,3.93,True,False,at position 2189
+3,inserted row,55,,,900055,,,900055,True,True,3.93,3.93,True,False,at position 273
+3,inserted row,56,,,900056,,,900056,True,True,3.93,3.93,True,False,at position 3065
+3,inserted row,57,,,900057,,,900057,True,True,3.93,3.93,True,False,at position 101
+3,inserted row,58,,,900058,,,900058,True,True,3.93,3.93,True,False,at position 387
+3,inserted row,59,,,900059,,,900059,True,True,3.93,3.93,True,False,at position 544
+3,inserted row,60,,,900060,,,900060,True,True,3.93,3.93,True,False,at position 1247
+3,inserted row,61,,,900061,,,900061,True,True,3.93,3.93,True,False,at position 1173
+3,inserted row,62,,,900062,,,900062,True,True,3.93,3.93,True,False,at position 4781
+3,inserted row,63,,,900063,,,900063,True,True,3.93,3.93,True,False,at position 1457
+3,inserted row,64,,,900064,,,900064,True,True,3.93,3.93,True,False,at position 4616
+3,inserted row,65,,,900065,,,900065,True,True,3.93,3.93,True,False,at position 3818
+3,inserted row,66,,,900066,,,900066,True,True,3.93,3.93,True,False,at position 2859
+3,inserted row,67,,,900067,,,900067,True,True,3.93,3.93,True,False,at position 1682
+3,inserted row,68,,,900068,,,900068,True,True,3.93,3.93,True,False,at position 4020
+3,inserted row,69,,,900069,,,900069,True,True,3.93,3.93,True,False,at position 2803
+3,inserted row,70,,,900070,,,900070,True,True,3.93,3.93,True,False,at position 3811
+3,inserted row,71,,,900071,,,900071,True,True,3.93,3.93,True,False,at position 2833
+3,inserted row,72,,,900072,,,900072,True,True,3.93,3.93,True,False,at position 3422
+3,inserted row,73,,,900073,,,900073,True,True,3.93,3.93,True,False,at position 179
+3,inserted row,74,,,900074,,,900074,True,True,3.93,3.93,True,False,at position 342
+3,inserted row,75,,,900075,,,900075,True,True,3.93,3.93,True,False,at position 3672
+3,inserted row,76,,,900076,,,900076,True,True,3.93,3.93,True,False,at position 877
+3,inserted row,77,,,900077,,,900077,True,True,3.93,3.93,True,False,at position 376
+3,inserted row,78,,,900078,,,900078,True,True,3.93,3.93,True,False,at position 1293
+3,inserted row,79,,,900079,,,900079,True,True,3.93,3.93,True,False,at position 1797
+3,inserted row,80,,,900080,,,900080,True,True,3.93,3.93,True,False,at position 613
+3,inserted row,81,,,900081,,,900081,True,True,3.93,3.93,True,False,at position 1888
+3,inserted row,82,,,900082,,,900082,True,True,3.93,3.93,True,False,at position 4359
+3,inserted row,83,,,900083,,,900083,True,True,3.93,3.93,True,False,at position 4151
+3,inserted row,84,,,900084,,,900084,True,True,3.93,3.93,True,False,at position 694
+3,inserted row,85,,,900085,,,900085,True,True,3.93,3.93,True,False,at position 4638
+3,inserted row,86,,,900086,,,900086,True,True,3.93,3.93,True,False,at position 4737
+3,inserted row,87,,,900087,,,900087,True,True,3.93,3.93,True,False,at position 4248
+3,inserted row,88,,,900088,,,900088,True,True,3.93,3.93,True,False,at position 2787
+3,inserted row,89,,,900089,,,900089,True,True,3.93,3.93,True,False,at position 1900
+3,inserted row,90,,,900090,,,900090,True,True,3.93,3.93,True,False,at position 3737
+3,inserted row,91,,,900091,,,900091,True,True,3.93,3.93,True,False,at position 4035
+3,inserted row,92,,,900092,,,900092,True,True,3.93,3.93,True,False,at position 3505
+3,inserted row,93,,,900093,,,900093,True,True,3.93,3.93,True,False,at position 3829
+3,inserted row,94,,,900094,,,900094,True,True,3.93,3.93,True,False,at position 2329
+3,inserted row,95,,,900095,,,900095,True,True,3.93,3.93,True,False,at position 3633
+3,inserted row,96,,,900096,,,900096,True,True,3.93,3.93,True,False,at position 1095
+3,inserted row,97,,,900097,,,900097,True,True,3.93,3.93,True,False,at position 1915
+3,inserted row,98,,,900098,,,900098,True,True,3.93,3.93,True,False,at position 1745
+3,inserted row,99,,,900099,,,900099,True,True,3.93,3.93,True,False,at position 2037
+3,inserted row,100,,,900100,,,900100,True,True,3.93,3.93,True,False,at position 2150
+3,pair keeping the average,1,1618 638,,,1618 638,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,2,1799 3530,,,1799 3530,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,3,2060 3894,,,2060 3894,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,4,1674 205,,,1674 205,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,5,127 530,,,127 530,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,6,2440 4733,,,2440 4733,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,7,3177 3599,,,3177 3599,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,8,1168 4179,,,1168 4179,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,9,2380 4701,,,2380 4701,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,10,1435 2611,,,1435 2611,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,11,1824 687,,,1824 687,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,12,1339 1474,,,1339 1474,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,13,4249 4388,,,4249 4388,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,14,2067 4578,,,2067 4578,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,15,1697 1802,,,1697 1802,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,16,2968 2990,,,2968 2990,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,17,1326 4318,,,1326 4318,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,18,1887 49,,,1887 49,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,19,4004 953,,,4004 953,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,20,1062 163,,,1062 163,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,21,2277 3225,,,2277 3225,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,22,2603 930,,,2603 930,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,23,3865 4372,,,3865 4372,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,24,1219 2811,,,1219 2811,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,25,1095 1319,,,1095 1319,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,26,2969 4779,,,2969 4779,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,27,2507 846,,,2507 846,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,28,451 653,,,451 653,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,29,1686 3222,,,1686 3222,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,30,1972 4791,,,1972 4791,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,31,1034 3559,,,1034 3559,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,32,1474 4264,,,1474 4264,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,33,2486 3365,,,2486 3365,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,34,2579 2960,,,2579 2960,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,35,2529 4505,,,2529 4505,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,36,363 3792,,,363 3792,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,37,3892 4071,,,3892 4071,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,38,2084 2987,,,2084 2987,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,39,1486 3488,,,1486 3488,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,40,1556 3025,,,1556 3025,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,41,4207 990,,,4207 990,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,42,2114 3595,,,2114 3595,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,43,2012 971,,,2012 971,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,44,1282 77,,,1282 77,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,45,1171 2815,,,1171 2815,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,46,4796 987,,,4796 987,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,47,2168 405,,,2168 405,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,48,2141 3732,,,2141 3732,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,49,1888 4197,,,1888 4197,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,50,3050 4150,,,3050 4150,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,51,2167 4529,,,2167 4529,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,52,2022 3894,,,2022 3894,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,53,1339 3600,,,1339 3600,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,54,372 889,,,372 889,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,55,233 2920,,,233 2920,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,56,2340 3810,,,2340 3810,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,57,2272 4969,,,2272 4969,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,58,2230 2308,,,2230 2308,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,59,2530 2572,,,2530 2572,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,60,3356 4410,,,3356 4410,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,61,2451 2559,,,2451 2559,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,62,1153 4706,,,1153 4706,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,63,1440 4842,,,1440 4842,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,64,204 3417,,,204 3417,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,65,4834 548,,,4834 548,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,66,1415 2086,,,1415 2086,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,67,28 637,,,28 637,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,68,2645 3462,,,2645 3462,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,69,2093 4165,,,2093 4165,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,70,3929 3974,,,3929 3974,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,71,1315 3471,,,1315 3471,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,72,4153 4391,,,4153 4391,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,73,4538 679,,,4538 679,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,74,2624 4106,,,2624 4106,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,75,2939 786,,,2939 786,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,76,3276 507,,,3276 507,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,77,3995 4079,,,3995 4079,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,78,2648 4784,,,2648 4784,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,79,2027 2784,,,2027 2784,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,80,4270 437,,,4270 437,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,81,287 718,,,287 718,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,82,3821 4160,,,3821 4160,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,83,2405 3472,,,2405 3472,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,84,2540 4706,,,2540 4706,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,85,1592 4796,,,1592 4796,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,86,2415 93,,,2415 93,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,87,1744 3081,,,1744 3081,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,88,2262 3068,,,2262 3068,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,89,366 3670,,,366 3670,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,90,4617 853,,,4617 853,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,91,3617 599,,,3617 599,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,pair keeping the average,92,335 4350,,,335 4350,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,93,404 4805,,,404 4805,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,94,3039 3511,,,3039 3511,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,95,2334 4332,,,2334 4332,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,96,2105 4641,,,2105 4641,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,97,1767 2272,,,1767 2272,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة المتابعة؟: +1 and -1
+3,pair keeping the average,98,3669 4318,,,3669 4318,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,99,1587 4585,,,1587 4585,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستقبال؟: +1 and -1
+3,pair keeping the average,100,3687 698,,,3687 698,,,True,True,3.93,3.93,True,False,هل أنت راضٍ عن خدمة الاستشارة؟: +1 and -1
+3,changed identifier,1,,4880,900001,,4880,900001,True,True,3.93,3.93,True,False,4880 -> 900001
+3,changed identifier,2,,4603,900002,,4603,900002,True,True,3.93,3.93,True,False,4603 -> 900002
+3,changed identifier,3,,2898,900003,,2898,900003,True,True,3.93,3.93,True,False,2898 -> 900003
+3,changed identifier,4,,1672,900004,,1672,900004,True,True,3.93,3.93,True,False,1672 -> 900004
+3,changed identifier,5,,4935,900005,,4935,900005,True,True,3.93,3.93,True,False,4935 -> 900005
+3,changed identifier,6,,3095,900006,,3095,900006,True,True,3.93,3.93,True,False,3095 -> 900006
+3,changed identifier,7,,3823,900007,,3823,900007,True,True,3.93,3.93,True,False,3823 -> 900007
+3,changed identifier,8,,1860,900008,,1860,900008,True,True,3.93,3.93,True,False,1860 -> 900008
+3,changed identifier,9,,480,900009,,480,900009,True,True,3.93,3.93,True,False,480 -> 900009
+3,changed identifier,10,,3135,900010,,3135,900010,True,True,3.93,3.93,True,False,3135 -> 900010
+3,changed identifier,11,,1694,900011,,1694,900011,True,True,3.93,3.93,True,False,1694 -> 900011
+3,changed identifier,12,,3258,900012,,3258,900012,True,True,3.93,3.93,True,False,3258 -> 900012
+3,changed identifier,13,,1693,900013,,1693,900013,True,True,3.93,3.93,True,False,1693 -> 900013
+3,changed identifier,14,,2555,900014,,2555,900014,True,True,3.93,3.93,True,False,2555 -> 900014
+3,changed identifier,15,,2848,900015,,2848,900015,True,True,3.93,3.93,True,False,2848 -> 900015
+3,changed identifier,16,,3095,900016,,3095,900016,True,True,3.93,3.93,True,False,3095 -> 900016
+3,changed identifier,17,,2984,900017,,2984,900017,True,True,3.93,3.93,True,False,2984 -> 900017
+3,changed identifier,18,,4176,900018,,4176,900018,True,True,3.93,3.93,True,False,4176 -> 900018
+3,changed identifier,19,,3489,900019,,3489,900019,True,True,3.93,3.93,True,False,3489 -> 900019
+3,changed identifier,20,,2985,900020,,2985,900020,True,True,3.93,3.93,True,False,2985 -> 900020
+3,changed identifier,21,,155,900021,,155,900021,True,True,3.93,3.93,True,False,155 -> 900021
+3,changed identifier,22,,3621,900022,,3621,900022,True,True,3.93,3.93,True,False,3621 -> 900022
+3,changed identifier,23,,1906,900023,,1906,900023,True,True,3.93,3.93,True,False,1906 -> 900023
+3,changed identifier,24,,3257,900024,,3257,900024,True,True,3.93,3.93,True,False,3257 -> 900024
+3,changed identifier,25,,4646,900025,,4646,900025,True,True,3.93,3.93,True,False,4646 -> 900025
+3,changed identifier,26,,4545,900026,,4545,900026,True,True,3.93,3.93,True,False,4545 -> 900026
+3,changed identifier,27,,3915,900027,,3915,900027,True,True,3.93,3.93,True,False,3915 -> 900027
+3,changed identifier,28,,3475,900028,,3475,900028,True,True,3.93,3.93,True,False,3475 -> 900028
+3,changed identifier,29,,1707,900029,,1707,900029,True,True,3.93,3.93,True,False,1707 -> 900029
+3,changed identifier,30,,3658,900030,,3658,900030,True,True,3.93,3.93,True,False,3658 -> 900030
+3,changed identifier,31,,4693,900031,,4693,900031,True,True,3.93,3.93,True,False,4693 -> 900031
+3,changed identifier,32,,1169,900032,,1169,900032,True,True,3.93,3.93,True,False,1169 -> 900032
+3,changed identifier,33,,512,900033,,512,900033,True,True,3.93,3.93,True,False,512 -> 900033
+3,changed identifier,34,,1516,900034,,1516,900034,True,True,3.93,3.93,True,False,1516 -> 900034
+3,changed identifier,35,,2505,900035,,2505,900035,True,True,3.93,3.93,True,False,2505 -> 900035
+3,changed identifier,36,,1799,900036,,1799,900036,True,True,3.93,3.93,True,False,1799 -> 900036
+3,changed identifier,37,,1924,900037,,1924,900037,True,True,3.93,3.93,True,False,1924 -> 900037
+3,changed identifier,38,,3399,900038,,3399,900038,True,True,3.93,3.93,True,False,3399 -> 900038
+3,changed identifier,39,,10,900039,,10,900039,True,True,3.93,3.93,True,False,10 -> 900039
+3,changed identifier,40,,3938,900040,,3938,900040,True,True,3.93,3.93,True,False,3938 -> 900040
+3,changed identifier,41,,3471,900041,,3471,900041,True,True,3.93,3.93,True,False,3471 -> 900041
+3,changed identifier,42,,3086,900042,,3086,900042,True,True,3.93,3.93,True,False,3086 -> 900042
+3,changed identifier,43,,3590,900043,,3590,900043,True,True,3.93,3.93,True,False,3590 -> 900043
+3,changed identifier,44,,2136,900044,,2136,900044,True,True,3.93,3.93,True,False,2136 -> 900044
+3,changed identifier,45,,2498,900045,,2498,900045,True,True,3.93,3.93,True,False,2498 -> 900045
+3,changed identifier,46,,1842,900046,,1842,900046,True,True,3.93,3.93,True,False,1842 -> 900046
+3,changed identifier,47,,1872,900047,,1872,900047,True,True,3.93,3.93,True,False,1872 -> 900047
+3,changed identifier,48,,4751,900048,,4751,900048,True,True,3.93,3.93,True,False,4751 -> 900048
+3,changed identifier,49,,4966,900049,,4966,900049,True,True,3.93,3.93,True,False,4966 -> 900049
+3,changed identifier,50,,1734,900050,,1734,900050,True,True,3.93,3.93,True,False,1734 -> 900050
+3,changed identifier,51,,3808,900051,,3808,900051,True,True,3.93,3.93,True,False,3808 -> 900051
+3,changed identifier,52,,2004,900052,,2004,900052,True,True,3.93,3.93,True,False,2004 -> 900052
+3,changed identifier,53,,2778,900053,,2778,900053,True,True,3.93,3.93,True,False,2778 -> 900053
+3,changed identifier,54,,2652,900054,,2652,900054,True,True,3.93,3.93,True,False,2652 -> 900054
+3,changed identifier,55,,2037,900055,,2037,900055,True,True,3.93,3.93,True,False,2037 -> 900055
+3,changed identifier,56,,4939,900056,,4939,900056,True,True,3.93,3.93,True,False,4939 -> 900056
+3,changed identifier,57,,4168,900057,,4168,900057,True,True,3.93,3.93,True,False,4168 -> 900057
+3,changed identifier,58,,359,900058,,359,900058,True,True,3.93,3.93,True,False,359 -> 900058
+3,changed identifier,59,,2770,900059,,2770,900059,True,True,3.93,3.93,True,False,2770 -> 900059
+3,changed identifier,60,,1020,900060,,1020,900060,True,True,3.93,3.93,True,False,1020 -> 900060
+3,changed identifier,61,,3158,900061,,3158,900061,True,True,3.93,3.93,True,False,3158 -> 900061
+3,changed identifier,62,,4550,900062,,4550,900062,True,True,3.93,3.93,True,False,4550 -> 900062
+3,changed identifier,63,,4315,900063,,4315,900063,True,True,3.93,3.93,True,False,4315 -> 900063
+3,changed identifier,64,,1585,900064,,1585,900064,True,True,3.93,3.93,True,False,1585 -> 900064
+3,changed identifier,65,,4343,900065,,4343,900065,True,True,3.93,3.93,True,False,4343 -> 900065
+3,changed identifier,66,,3586,900066,,3586,900066,True,True,3.93,3.93,True,False,3586 -> 900066
+3,changed identifier,67,,30,900067,,30,900067,True,True,3.93,3.93,True,False,30 -> 900067
+3,changed identifier,68,,754,900068,,754,900068,True,True,3.93,3.93,True,False,754 -> 900068
+3,changed identifier,69,,3423,900069,,3423,900069,True,True,3.93,3.93,True,False,3423 -> 900069
+3,changed identifier,70,,3415,900070,,3415,900070,True,True,3.93,3.93,True,False,3415 -> 900070
+3,changed identifier,71,,65,900071,,65,900071,True,True,3.93,3.93,True,False,65 -> 900071
+3,changed identifier,72,,2508,900072,,2508,900072,True,True,3.93,3.93,True,False,2508 -> 900072
+3,changed identifier,73,,4505,900073,,4505,900073,True,True,3.93,3.93,True,False,4505 -> 900073
+3,changed identifier,74,,571,900074,,571,900074,True,True,3.93,3.93,True,False,571 -> 900074
+3,changed identifier,75,,1870,900075,,1870,900075,True,True,3.93,3.93,True,False,1870 -> 900075
+3,changed identifier,76,,2100,900076,,2100,900076,True,True,3.93,3.93,True,False,2100 -> 900076
+3,changed identifier,77,,3163,900077,,3163,900077,True,True,3.93,3.93,True,False,3163 -> 900077
+3,changed identifier,78,,2869,900078,,2869,900078,True,True,3.93,3.93,True,False,2869 -> 900078
+3,changed identifier,79,,2033,900079,,2033,900079,True,True,3.93,3.93,True,False,2033 -> 900079
+3,changed identifier,80,,1352,900080,,1352,900080,True,True,3.93,3.93,True,False,1352 -> 900080
+3,changed identifier,81,,652,900081,,652,900081,True,True,3.93,3.93,True,False,652 -> 900081
+3,changed identifier,82,,3165,900082,,3165,900082,True,True,3.93,3.93,True,False,3165 -> 900082
+3,changed identifier,83,,789,900083,,789,900083,True,True,3.93,3.93,True,False,789 -> 900083
+3,changed identifier,84,,1708,900084,,1708,900084,True,True,3.93,3.93,True,False,1708 -> 900084
+3,changed identifier,85,,4052,900085,,4052,900085,True,True,3.93,3.93,True,False,4052 -> 900085
+3,changed identifier,86,,835,900086,,835,900086,True,True,3.93,3.93,True,False,835 -> 900086
+3,changed identifier,87,,816,900087,,816,900087,True,True,3.93,3.93,True,False,816 -> 900087
+3,changed identifier,88,,907,900088,,907,900088,True,True,3.93,3.93,True,False,907 -> 900088
+3,changed identifier,89,,158,900089,,158,900089,True,True,3.93,3.93,True,False,158 -> 900089
+3,changed identifier,90,,3192,900090,,3192,900090,True,True,3.93,3.93,True,False,3192 -> 900090
+3,changed identifier,91,,993,900091,,993,900091,True,True,3.93,3.93,True,False,993 -> 900091
+3,changed identifier,92,,1646,900092,,1646,900092,True,True,3.93,3.93,True,False,1646 -> 900092
+3,changed identifier,93,,2084,900093,,2084,900093,True,True,3.93,3.93,True,False,2084 -> 900093
+3,changed identifier,94,,300,900094,,300,900094,True,True,3.93,3.93,True,False,300 -> 900094
+3,changed identifier,95,,3281,900095,,3281,900095,True,True,3.93,3.93,True,False,3281 -> 900095
+3,changed identifier,96,,982,900096,,982,900096,True,True,3.93,3.93,True,False,982 -> 900096
+3,changed identifier,97,,4874,900097,,4874,900097,True,True,3.93,3.93,True,False,4874 -> 900097
+3,changed identifier,98,,4503,900098,,4503,900098,True,True,3.93,3.93,True,False,4503 -> 900098
+3,changed identifier,99,,4386,900099,,4386,900099,True,True,3.93,3.93,True,False,4386 -> 900099
+3,changed identifier,100,,2063,900100,,2063,900100,True,True,3.93,3.93,True,False,2063 -> 900100
+3,changed date,1,641,,,641,,,True,True,3.93,3.93,True,False,"shifted 2 days, 23:18:00"
+3,changed date,2,1736,,,1736,,,True,True,3.93,3.93,True,False,"shifted 2 days, 6:58:00"
+3,changed date,3,3169,,,3169,,,True,True,3.93,3.93,True,False,"shifted -1 day, 8:03:00"
+3,changed date,4,4415,,,4415,,,True,True,3.93,3.93,True,False,"shifted -1 day, 19:58:00"
+3,changed date,5,4073,,,4073,,,True,True,3.93,3.93,True,False,shifted 7:06:00
+3,changed date,6,2090,,,2090,,,True,True,3.93,3.93,True,False,"shifted -1 day, 1:41:00"
+3,changed date,7,757,,,757,,,True,True,3.93,3.93,True,False,"shifted -2 days, 14:36:00"
+3,changed date,8,2072,,,2072,,,True,True,3.93,3.93,True,False,"shifted 1 day, 1:47:00"
+3,changed date,9,2141,,,2141,,,True,True,3.93,3.93,True,False,"shifted 2 days, 6:24:00"
+3,changed date,10,1707,,,1707,,,True,True,3.93,3.93,True,False,"shifted 2 days, 5:43:00"
+3,changed date,11,4978,,,4978,,,True,True,3.93,3.93,True,False,shifted 6:44:00
+3,changed date,12,2557,,,2557,,,True,True,3.93,3.93,True,False,"shifted 2 days, 8:39:00"
+3,changed date,13,909,,,909,,,True,True,3.93,3.93,True,False,"shifted -3 days, 20:40:00"
+3,changed date,14,3358,,,3358,,,True,True,3.93,3.93,True,False,"shifted -1 day, 6:25:00"
+3,changed date,15,2808,,,2808,,,True,True,3.93,3.93,True,False,"shifted 2 days, 12:57:00"
+3,changed date,16,3050,,,3050,,,True,True,3.93,3.93,True,False,"shifted -1 day, 18:42:00"
+3,changed date,17,1565,,,1565,,,True,True,3.93,3.93,True,False,"shifted 1 day, 10:39:00"
+3,changed date,18,402,,,402,,,True,True,3.93,3.93,True,False,shifted 2:26:00
+3,changed date,19,442,,,442,,,True,True,3.93,3.93,True,False,"shifted 1 day, 4:07:00"
+3,changed date,20,620,,,620,,,True,True,3.93,3.93,True,False,shifted 19:06:00
+3,changed date,21,2907,,,2907,,,True,True,3.93,3.93,True,False,"shifted -1 day, 12:25:00"
+3,changed date,22,3373,,,3373,,,True,True,3.93,3.93,True,False,shifted 19:50:00
+3,changed date,23,1245,,,1245,,,True,True,3.93,3.93,True,False,"shifted 2 days, 8:39:00"
+3,changed date,24,1173,,,1173,,,True,True,3.93,3.93,True,False,"shifted 2 days, 20:23:00"
+3,changed date,25,149,,,149,,,True,True,3.93,3.93,True,False,"shifted -1 day, 8:39:00"
+3,changed date,26,1185,,,1185,,,True,True,3.93,3.93,True,False,"shifted -1 day, 19:26:00"
+3,changed date,27,4609,,,4609,,,True,True,3.93,3.93,True,False,"shifted 1 day, 11:03:00"
+3,changed date,28,2848,,,2848,,,True,True,3.93,3.93,True,False,"shifted 2 days, 19:44:00"
+3,changed date,29,4538,,,4538,,,True,True,3.93,3.93,True,False,"shifted -2 days, 9:23:00"
+3,changed date,30,1339,,,1339,,,True,True,3.93,3.93,True,False,"shifted 1 day, 3:19:00"
+3,changed date,31,3389,,,3389,,,True,True,3.93,3.93,True,False,"shifted -2 days, 22:31:00"
+3,changed date,32,2610,,,2610,,,True,True,3.93,3.93,True,False,"shifted -2 days, 8:58:00"
+3,changed date,33,1341,,,1341,,,True,True,3.93,3.93,True,False,"shifted -1 day, 6:40:00"
+3,changed date,34,220,,,220,,,True,True,3.93,3.93,True,False,"shifted -2 days, 21:55:00"
+3,changed date,35,2538,,,2538,,,True,True,3.93,3.93,True,False,"shifted -2 days, 14:25:00"
+3,changed date,36,4786,,,4786,,,True,True,3.93,3.93,True,False,"shifted -1 day, 21:56:00"
+3,changed date,37,2855,,,2855,,,True,True,3.93,3.93,True,False,"shifted -2 days, 23:15:00"
+3,changed date,38,3190,,,3190,,,True,True,3.93,3.93,True,False,"shifted 2 days, 6:28:00"
+3,changed date,39,162,,,162,,,True,True,3.93,3.93,True,False,shifted 14:33:00
+3,changed date,40,4456,,,4456,,,True,True,3.93,3.93,True,False,"shifted 1 day, 10:04:00"
+3,changed date,41,3283,,,3283,,,True,True,3.93,3.93,True,False,shifted 17:15:00
+3,changed date,42,2433,,,2433,,,True,True,3.93,3.93,True,False,"shifted -3 days, 10:30:00"
+3,changed date,43,2406,,,2406,,,True,True,3.93,3.93,True,False,"shifted -3 days, 23:46:00"
+3,changed date,44,4983,,,4983,,,True,True,3.93,3.93,True,False,"shifted 2 days, 5:08:00"
+3,changed date,45,1783,,,1783,,,True,True,3.93,3.93,True,False,"shifted -1 day, 17:57:00"
+3,changed date,46,4061,,,4061,,,True,True,3.93,3.93,True,False,"shifted -1 day, 5:18:00"
+3,changed date,47,2876,,,2876,,,True,True,3.93,3.93,True,False,"shifted 2 days, 18:44:00"
+3,changed date,48,2582,,,2582,,,True,True,3.93,3.93,True,False,"shifted 2 days, 18:16:00"
+3,changed date,49,1657,,,1657,,,True,True,3.93,3.93,True,False,"shifted -2 days, 7:41:00"
+3,changed date,50,2458,,,2458,,,True,True,3.93,3.93,True,False,"shifted -2 days, 6:31:00"
+3,changed date,51,3787,,,3787,,,True,True,3.93,3.93,True,False,"shifted 2 days, 13:42:00"
+3,changed date,52,4604,,,4604,,,True,True,3.93,3.93,True,False,"shifted 2 days, 12:43:00"
+3,changed date,53,2914,,,2914,,,True,True,3.93,3.93,True,False,"shifted 1 day, 0:46:00"
+3,changed date,54,3815,,,3815,,,True,True,3.93,3.93,True,False,"shifted 1 day, 19:07:00"
+3,changed date,55,847,,,847,,,True,True,3.93,3.93,True,False,"shifted 2 days, 8:30:00"
+3,changed date,56,3845,,,3845,,,True,True,3.93,3.93,True,False,"shifted -1 day, 2:01:00"
+3,changed date,57,4788,,,4788,,,True,True,3.93,3.93,True,False,"shifted -3 days, 13:40:00"
+3,changed date,58,4112,,,4112,,,True,True,3.93,3.93,True,False,"shifted -1 day, 18:27:00"
+3,changed date,59,955,,,955,,,True,True,3.93,3.93,True,False,shifted 21:21:00
+3,changed date,60,3872,,,3872,,,True,True,3.93,3.93,True,False,shifted 22:37:00
+3,changed date,61,2056,,,2056,,,True,True,3.93,3.93,True,False,"shifted -1 day, 17:48:00"
+3,changed date,62,4219,,,4219,,,True,True,3.93,3.93,True,False,shifted 16:41:00
+3,changed date,63,203,,,203,,,True,True,3.93,3.93,True,False,"shifted -2 days, 9:07:00"
+3,changed date,64,445,,,445,,,True,True,3.93,3.93,True,False,"shifted 2 days, 11:53:00"
+3,changed date,65,920,,,920,,,True,True,3.93,3.93,True,False,"shifted -1 day, 15:00:00"
+3,changed date,66,1694,,,1694,,,True,True,3.93,3.93,True,False,shifted 5:55:00
+3,changed date,67,4345,,,4345,,,True,True,3.93,3.93,True,False,shifted 13:00:00
+3,changed date,68,1791,,,1791,,,True,True,3.93,3.93,True,False,"shifted 2 days, 16:17:00"
+3,changed date,69,1046,,,1046,,,True,True,3.93,3.93,True,False,"shifted 2 days, 23:32:00"
+3,changed date,70,729,,,729,,,True,True,3.93,3.93,True,False,"shifted 2 days, 18:37:00"
+3,changed date,71,4061,,,4061,,,True,True,3.93,3.93,True,False,"shifted -2 days, 10:40:00"
+3,changed date,72,1481,,,1481,,,True,True,3.93,3.93,True,False,shifted 14:22:00
+3,changed date,73,140,,,140,,,True,True,3.93,3.93,True,False,"shifted 1 day, 8:32:00"
+3,changed date,74,4713,,,4713,,,True,True,3.93,3.93,True,False,"shifted -1 day, 3:03:00"
+3,changed date,75,2435,,,2435,,,True,True,3.93,3.93,True,False,shifted 0:35:00
+3,changed date,76,1997,,,1997,,,True,True,3.93,3.93,True,False,"shifted 1 day, 10:30:00"
+3,changed date,77,4024,,,4024,,,True,True,3.93,3.93,True,False,shifted 3:36:00
+3,changed date,78,4531,,,4531,,,True,True,3.93,3.93,True,False,shifted 16:32:00
+3,changed date,79,1739,,,1739,,,True,True,3.93,3.93,True,False,"shifted 2 days, 16:01:00"
+3,changed date,80,799,,,799,,,True,True,3.93,3.93,True,False,"shifted -1 day, 5:54:00"
+3,changed date,81,4543,,,4543,,,True,True,3.93,3.93,True,False,"shifted -3 days, 16:46:00"
+3,changed date,82,154,,,154,,,True,True,3.93,3.93,True,False,"shifted -1 day, 9:22:00"
+3,changed date,83,3326,,,3326,,,True,True,3.93,3.93,True,False,"shifted -2 days, 4:46:00"
+3,changed date,84,2171,,,2171,,,True,True,3.93,3.93,True,False,"shifted 2 days, 14:57:00"
+3,changed date,85,4645,,,4645,,,True,True,3.93,3.93,True,False,"shifted -3 days, 11:57:00"
+3,changed date,86,1451,,,1451,,,True,True,3.93,3.93,True,False,"shifted -3 days, 21:07:00"
+3,changed date,87,4681,,,4681,,,True,True,3.93,3.93,True,False,"shifted 2 days, 21:20:00"
+3,changed date,88,4826,,,4826,,,True,True,3.93,3.93,True,False,"shifted 1 day, 18:49:00"
+3,changed date,89,3736,,,3736,,,True,True,3.93,3.93,True,False,"shifted -3 days, 13:35:00"
+3,changed date,90,3991,,,3991,,,True,True,3.93,3.93,True,False,"shifted -3 days, 22:24:00"
+3,changed date,91,1160,,,1160,,,True,True,3.93,3.93,True,False,"shifted -1 day, 12:34:00"
+3,changed date,92,437,,,437,,,True,True,3.93,3.93,True,False,"shifted -3 days, 3:36:00"
+3,changed date,93,1209,,,1209,,,True,True,3.93,3.93,True,False,"shifted 1 day, 22:21:00"
+3,changed date,94,1710,,,1710,,,True,True,3.93,3.93,True,False,"shifted -3 days, 13:12:00"
+3,changed date,95,2875,,,2875,,,True,True,3.93,3.93,True,False,"shifted -2 days, 3:27:00"
+3,changed date,96,674,,,674,,,True,True,3.93,3.93,True,False,"shifted 2 days, 12:30:00"
+3,changed date,97,3581,,,3581,,,True,True,3.93,3.93,True,False,shifted 14:54:00
+3,changed date,98,2564,,,2564,,,True,True,3.93,3.93,True,False,"shifted -1 day, 18:32:00"
+3,changed date,99,2472,,,2472,,,True,True,3.93,3.93,True,False,"shifted 2 days, 3:26:00"
+3,changed date,100,542,,,542,,,True,True,3.93,3.93,True,False,"shifted -3 days, 16:35:00"

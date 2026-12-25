@@ -1,0 +1,7 @@
+VERIFICATION STAMP
+Dataset: المرحلة 1 - 100 رد
+Period: 2026-12-20 to 2026-12-20 (UTC+03:00)
+Responses: 100
+Indicator: متوسط الرضا عن الخدمات = 3.92 (mean of the answers, columns: هل أنت راضٍ عن خدمة الاستقبال؟; هل أنت راضٍ عن خدمة الاستشارة؟; هل أنت راضٍ عن خدمة المتابعة؟)
+Dataset hash (SHA-256): 1b7ca194f061073f3db6eef9ae4de556e7f2c3afeec8ab76d9c286bc0e535a78
+Timestamp: DigiCert, Inc., 2026-12-20 18:53:33 UTC

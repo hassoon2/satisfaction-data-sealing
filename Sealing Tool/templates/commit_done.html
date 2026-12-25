@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Commitment made{% endblock %}
+{% block body %}
+<h1>Commitment made</h1>
+{% if cf.anchored %}
+  <div class="msg good">Timestamped by {{ cf.timestamps[0].authority }} at {{ cf.timestamps[0].time | replace('T', ' ') | replace('Z', ' UTC') }}.</div>
+  {% if late %}<div class="msg bad">The survey's opening time has already passed. Verification will report that this commitment was made after the survey opened.</div>{% endif %}
+{% else %}
+  <div class="msg bad">No timestamping authority could be reached, so the commitment is not anchored. When the connection is back, and before the survey opens, press "Timestamp now" for it on the <a href="{{ url_for('download') }}">Download</a> page.
+    <ul>{% for p in problems %}<li>{{ p }}</li>{% endfor %}</ul></div>
+{% endif %}
+<dl>
+  <dt>Survey</dt><dd>{{ cf.commitment.survey }}</dd>
+  <dt>Period</dt><dd>{{ cf.commitment.period.opens | replace('T', ' ') }} to {{ cf.commitment.period.closes | replace('T', ' ') }}</dd>
+  <dt>Sealing deadline</dt><dd>{{ cf.commitment.sealing_deadline | replace('T', ' ') }}</dd>
+  <dt>Commitment hash</dt><dd class="hash">{{ cf.commitment_hash }}</dd>
+</dl>
+<p><a class="button" href="{{ url_for('commitment_file', key=key) }}">Download the commitment</a></p>
+<p class="note">Give this file to the party that will assess the result before the survey opens. It holds no response data.</p>
+{% endblock %}

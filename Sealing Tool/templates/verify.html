@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Verify{% endblock %}
+{% block body %}
+<h1>3 Verify</h1>
+<p class="lead">With the certificate alone, only the time of the seal is checked. Add the commitment, as you received it before the survey opened, to check the indicator definitions and the deadline, the data to check the responses and the indicators, and the seal file to name any row that changed. A full verification needs all four files.</p>
+<form method="post" enctype="multipart/form-data">
+  <label>Certificate (required)
+    <input type="file" name="certificate" accept=".json" required></label>
+  <label>Commitment
+    <input type="file" name="commitment" accept=".json"></label>
+  <label>Seal file
+    <input type="file" name="seal" accept=".json"></label>
+  <label>Data file (.xlsx or .csv)
+    <input type="file" name="data" accept=".xlsx,.csv"></label>
+  <button>Verify</button>
+</form>
+{% endblock %}

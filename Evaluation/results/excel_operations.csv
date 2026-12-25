@@ -1,0 +1,16 @@
+﻿stage,operation,file,cells_compared,cells_changed_by_excel,example,tool_reports_change,tool_changed,tool_deleted,tool_inserted,indicator_recalculated,baseline_reports_change
+1,open and save,op1-open-save.xlsx,600,0,,False,0,0,0,3.92,True
+1,xlsx to CSV UTF-8,op2-csv-utf8.csv,600,0,,False,0,0,0,3.92,True
+1,reorder the columns,op3-reorder-columns.xlsx,600,0,,False,0,0,0,3.92,True
+1,reorder the rows,op4-sort-rows.xlsx,600,0,,False,0,0,0,3.92,True
+1,number formatting,op5-number-format.xlsx,600,0,,False,0,0,0,3.92,True
+2,open and save,op1-open-save.xlsx,6000,0,,False,0,0,0,3.95,True
+2,xlsx to CSV UTF-8,op2-csv-utf8.csv,6000,0,,False,0,0,0,3.95,True
+2,reorder the columns,op3-reorder-columns.xlsx,6000,0,,False,0,0,0,3.95,True
+2,reorder the rows,op4-sort-rows.xlsx,6000,0,,False,0,0,0,3.95,True
+2,number formatting,op5-number-format.xlsx,6000,0,,False,0,0,0,3.95,True
+3,open and save,op1-open-save.xlsx,30000,0,,False,0,0,0,3.93,True
+3,xlsx to CSV UTF-8,op2-csv-utf8.csv,30000,0,,False,0,0,0,3.93,True
+3,reorder the columns,op3-reorder-columns.xlsx,30000,0,,False,0,0,0,3.93,True
+3,reorder the rows,op4-sort-rows.xlsx,30000,0,,False,0,0,0,3.93,True
+3,number formatting,op5-number-format.xlsx,30000,0,,False,0,0,0,3.93,True

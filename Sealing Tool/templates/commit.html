@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Commit{% endblock %}
+{% block body %}
+<h1>1 Commit before the survey opens</h1>
+<p class="lead">This record fixes what will be measured and how. It is timestamped now, and you give it to the party that will assess the result before the survey opens.</p>
+<form method="post">
+  <label>Survey name
+    <input name="survey" required value="{{ form.survey }}"></label>
+  <label>Questions, one per line, written exactly as the column names in the file the platform exports
+    <textarea name="questions" rows="7" required>{{ form.questions }}</textarea></label>
+  <div class="row">
+    <label>Survey opens <input type="datetime-local" name="opens" required value="{{ form.opens }}"></label>
+    <label>Survey closes <input type="datetime-local" name="closes" required value="{{ form.closes }}"></label>
+    <label>Sealing deadline <input type="datetime-local" name="deadline" required value="{{ form.deadline }}"></label>
+    <label>Time zone (UTC offset)
+      <select name="tz">{% for z in zones %}<option {% if (form.tz or '+03:00') == z %}selected{% endif %}>{{ z }}</option>{% endfor %}</select></label>
+  </div>
+  <h2>Indicators</h2>
+  <p class="hint">Define one to three. Question numbers refer to the list above, in its order, e.g. 1-5 or 1, 3, 4. Empty answers are left out. "At or above" is used only by the percentage of answers at or above.</p>
+  {% for i in [1, 2, 3] %}
+  <fieldset>
+    <legend>Indicator {{ i }}{% if i > 1 %} (optional){% endif %}</legend>
+    <div class="row">
+      <label>Name <input name="name{{ i }}" {% if i == 1 %}required{% endif %} value="{{ form['name' ~ i] }}"></label>
+      <label>Question numbers <input name="cols{{ i }}" value="{{ form['cols' ~ i] }}" placeholder="1-5"></label>
+      <label>Calculated as
+        <select name="op{{ i }}">
+          <option value="percent_at_or_above" {% if form['op' ~ i] != 'mean' %}selected{% endif %}>Percentage of answers at or above</option>
+          <option value="mean" {% if form['op' ~ i] == 'mean' %}selected{% endif %}>Mean of the answers</option>
+        </select></label>
+    </div>
+    <div class="row">
+      <label>At or above <input name="thr{{ i }}" value="{{ form['thr' ~ i] or '4' }}" size="4"></label>
+      <label>Decimal places <input type="number" name="dec{{ i }}" min="0" max="4" value="{{ form['dec' ~ i] or '1' }}"></label>
+    </div>
+  </fieldset>
+  {% endfor %}
+  <button>Make and timestamp the commitment</button>
+</form>
+{% endblock %}

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Sealed{% endblock %}
+{% block body %}
+<h1>Dataset sealed</h1>
+{% if c.anchored %}
+  <div class="msg good">Timestamped by {{ c.timestamps[0].authority }} at {{ c.timestamps[0].time | replace('T', ' ') | replace('Z', ' UTC') }}.</div>
+  {% if late %}<div class="msg bad">This seal was timestamped after the sealing deadline in the commitment. Verification will report it.</div>{% endif %}
+{% else %}
+  <div class="msg bad">No timestamping authority could be reached, so this certificate is marked as not anchored. When the connection is back, press "Timestamp now" for it on the <a href="{{ url_for('download') }}">Download</a> page.
+    <ul>{% for p in problems %}<li>{{ p }}</li>{% endfor %}</ul></div>
+{% endif %}
+<dl>
+  <dt>Dataset</dt><dd>{{ c.dataset_name }}</dd>
+  <dt>Responses</dt><dd>{{ c.response_count }}</dd>
+  {% for d in c.indicators %}<dt>Indicator</dt><dd>{{ indicator_text(d, d.value) }}</dd>{% endfor %}
+  <dt>Dataset hash</dt><dd class="hash">{{ c.dataset_hash }}</dd>
+  <dt>Trust level</dt><dd>{{ c.trust_level_meaning }}</dd>
+</dl>
+<h2>Verification stamp for the report</h2>
+<pre class="stamp">{{ stamp }}</pre>
+<h2>Files</h2>
+<ul class="files">
+  <li><a href="{{ url_for('dataset_file', key=key, name='certificate.json') }}">Certificate</a> — may be published, unless the survey is small and its answers are easy to guess.</li>
+  <li><a href="{{ url_for('dataset_file', key=key, name='seal.json') }}">Seal file</a> — keep it with the data. Do not publish it.</li>
+  <li><a href="{{ url_for('dataset_file', key=key, name='stamp.txt') }}">Verification stamp</a> — for the published report, with the same exception.</li>
+  {% if assigned %}<li><a href="{{ url_for('dataset_file', key=key, name='data-with-ids' ~ suffix) }}">Data with the assigned identifiers</a> — keep this copy; verify against it from now on.</li>{% endif %}
+</ul>
+{% endblock %}

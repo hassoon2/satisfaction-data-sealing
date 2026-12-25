@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Seal{% endblock %}
+{% block body %}
+<h1>2 Seal the exported file</h1>
+<div class="msg good">{{ filename }}: {{ count }} responses, {{ columns | length }} columns.</div>
+<form method="post">
+  <input type="hidden" name="token" value="{{ token }}">
+  <input type="hidden" name="commitment" value="{{ form.commitment }}">
+  <input type="hidden" name="dataset_name" value="{{ form.dataset_name }}">
+  <label>Which column holds the response identifier?
+    <select name="id_column">
+      {% for c in columns %}<option value="{{ c }}">{{ c }}</option>{% endfor %}
+      <option value="">The file has no identifier: assign one to each row</option>
+    </select></label>
+  <p class="hint">If identifiers are assigned, download the copy of the data that carries them and keep it: later checks need that copy.</p>
+  <button>Seal and timestamp</button>
+</form>
+{% endblock %}

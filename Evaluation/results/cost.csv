@@ -1,0 +1,4 @@
+﻿stage,responses,data_file_bytes,seal_seconds_median,anchoring_seconds,verify_seconds_median,certificate_bytes,seal_file_bytes,seal_bytes_per_response
+1,100,8098,0.02,0.798,0.083,16557,10491,104.9
+2,1000,31936,0.136,0.632,0.195,16562,103192,103.2
+3,5000,129551,0.621,0.583,0.592,16562,519192,103.8

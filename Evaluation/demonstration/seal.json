@@ -1,0 +1,69 @@
+{
+  "format": "seal/1",
+  "dataset_hash": "81087e17b43dd8e0f91cb7cb786e5623522ca4808057c8e6ee7cf690a2dcaada",
+  "identifier_column": "Response ID",
+  "ruleset_version": "1",
+  "note": "Response hashes are not to be published. This file travels only with the data.",
+  "responses": [
+    [
+      "R000001",
+      "392702c7086ec8be3c9a71ec4e527193a70eedfc698e60c849ea375eb364e541"
+    ],
+    [
+      "R000002",
+      "197fea02458e0ffe102e3b1c07659e6f7638031db4254f506e0ab430710ae52d"
+    ],
+    [
+      "R000003",
+      "e6f6f74b4e80b4dede621793ba8f7a578a596c6b8c72eceba7da7e3bb5256d0a"
+    ],
+    [
+      "R000004",
+      "90065a565cf693875638a89200d2af9662663a514c7f02a350899fbecf44e498"
+    ],
+    [
+      "R000005",
+      "00c2f4606b9ecfe37f79cbdc1fdbfbe9c373853759074f2c96269ee7633125ed"
+    ],
+    [
+      "R000006",
+      "ff258833479efee31bf396a0e50cb0f15908868de21f583015bc7f621463864f"
+    ],
+    [
+      "R000007",
+      "552d288406bf86a282cdbef03ce47a6cf2e08cfbdb62163c566d455e52907e44"
+    ],
+    [
+      "R000008",
+      "4a700e41860c49fd540f28bb5dc9cafe1f439a44585094272a97d7825d6e0cb1"
+    ],
+    [
+      "R000009",
+      "e8a559fdae312adbbfdc7345d54e99dcb97efe75131ed6441a29eec1b2aad16e"
+    ],
+    [
+      "R000010",
+      "0c99fe8ad2adc659d54cc1728174f6ca9890655cb978185f9b8ea818b86c2c89"
+    ],
+    [
+      "R000011",
+      "5c9a2c9bcdbb2ca7d692ba5d4fcea3952a433178c4105c3bfca8aaec26605438"
+    ],
+    [
+      "R000012",
+      "cf1cb0883ab9d4350aa4519c4c9519c78576fdc959bffc828bfaadd053c86aaa"
+    ],
+    [
+      "R000013",
+      "e3bf6d10edea9ba023fcecf6d8bf0fe0311d5f229202ff52f0244a17ff6b49ec"
+    ],
+    [
+      "R000014",
+      "59827d59aa62910f5f0d9342334f3490cd2e0c2c78c47ddc4dd4db911d7e8cdf"
+    ],
+    [
+      "R000015",
+      "4cf9ff29df669ac61de26c1e5ea263bf3c08c433a6eb3e59cac80c01655ca7c5"
+    ]
+  ]
+}

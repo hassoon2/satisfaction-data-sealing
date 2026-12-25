@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Verification result{% endblock %}
+{% block body %}
+<h1>Verification of “{{ r.dataset_name }}”</h1>
+{% if not r.intact %}
+  <div class="msg bad big">Problems found. See the checks marked ✗.</div>
+{% elif r.missing %}
+  <div class="msg part big">Partial verification. The checks that could be made passed. Not given: {{ r.missing | join(', ') }}.</div>
+{% else %}
+  <div class="msg good big">Full verification. Every check passed.</div>
+{% endif %}
+<ul class="checks">
+{% for ch in r.checks %}
+  <li class="{{ ch.status }}"><span class="mark">{{ {'pass': '✓', 'fail': '✗', 'info': 'i'}[ch.status] }}</span>
+    <b>{{ ch.title }}</b>{% if ch.detail %}<br><span>{{ ch.detail }}</span>{% endif %}</li>
+{% endfor %}
+</ul>
+{% if r.changed or r.deleted or r.inserted %}
+<h2>Rows that differ from the seal</h2>
+<table>
+  <thead><tr><th>Response identifier</th><th>What happened</th><th>Row in the file</th></tr></thead>
+  <tbody>
+  {% for rid, n in r.changed %}<tr><td>{{ rid }}</td><td>Changed</td><td>{{ n }}</td></tr>{% endfor %}
+  {% for rid, n in r.deleted %}<tr><td>{{ rid }}</td><td>Deleted</td><td>—</td></tr>{% endfor %}
+  {% for rid, n in r.inserted %}<tr><td>{{ rid }}</td><td>Inserted</td><td>{{ n }}</td></tr>{% endfor %}
+  </tbody>
+</table>
+<p class="hint">A changed identifier appears as one row deleted under the old identifier and one inserted under the new one.</p>
+{% endif %}
+<p class="hash">Dataset hash in the certificate: {{ r.dataset_hash }}</p>
+<p><a class="button" href="{{ url_for('verify') }}">Verify another</a></p>
+{% endblock %}

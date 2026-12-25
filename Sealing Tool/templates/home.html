@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block body %}
+<h1>Seal survey responses so the published figure can be checked</h1>
+<p class="lead">Four steps. Each one is a page: fill in the form or choose a file, then press the button.</p>
+<div class="cards">
+  <a class="card" href="{{ url_for('commit') }}"><b>1 Commit</b><span>Before the survey opens: fix the questions, the period, the sealing deadline and how each indicator is calculated. The record is timestamped.</span></a>
+  <a class="card" href="{{ url_for('seal') }}"><b>2 Seal</b><span>After the survey closes: choose the file exported from the survey platform. The tool seals it, calculates the indicators and timestamps the seal.</span></a>
+  <a class="card" href="{{ url_for('verify') }}"><b>3 Verify</b><span>At any time: check a certificate, and with the data, name any row changed, deleted or added since sealing, and recalculate the indicators.</span></a>
+  <a class="card" href="{{ url_for('download') }}"><b>4 Download</b><span>The commitment, the certificate, the seal file and the verification stamp for the published report.</span></a>
+</div>
+<p class="note">Trust level of this tool: Level 1. It seals a file a person exported from the platform, so anything that happened before the sealing is outside the seal, and every certificate says so.</p>
+{% endblock %}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Sealing tool{% endblock %} · Satisfaction data sealing</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <a class="brand" href="{{ url_for('home') }}">Satisfaction data sealing</a>
+  <nav>
+    <a href="{{ url_for('commit') }}" {% if request.endpoint == 'commit' %}class="on"{% endif %}>1 Commit</a>
+    <a href="{{ url_for('seal') }}" {% if request.endpoint == 'seal' %}class="on"{% endif %}>2 Seal</a>
+    <a href="{{ url_for('verify') }}" {% if request.endpoint == 'verify' %}class="on"{% endif %}>3 Verify</a>
+    <a href="{{ url_for('download') }}" {% if request.endpoint == 'download' %}class="on"{% endif %}>4 Download</a>
+  </nav>
+</header>
+<main>
+{% if error %}<div class="msg bad" role="alert">{{ error }}</div>{% endif %}
+{% block body %}{% endblock %}
+</main>
+<footer>Runs on this computer only. Responses never leave it; only a hash is sent to the timestamping authority.</footer>
+</body>
+</html>
